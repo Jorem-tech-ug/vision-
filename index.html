@@ -1,0 +1,1305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#124734">
+  <title>Vision Nursery and Primary School | School Portal</title>
+  <link rel="icon" href="assets/school-mark.svg" type="image/svg+xml">
+  <style>
+
+500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{--green:#124734;--green2:#1f6a4c;--gold:#e9b949;--ink:#1c2d26;--muted:#68776f;--paper:#fffdf8;--line:#dce5df;--soft:#eff6f0;--red:#9c2828}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:var(--green2)}.topbar{height:auto;min-height:78px;padding:14px clamp(18px,5vw,72px);display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.brand{display:flex;gap:10px;align-items:center;color:var(--green);text-decoration:none}.brand span{display:grid;line-height:1.25}.brand b{font-family:Arial,Helvetica,sans-serif;font-size:1.02rem}.brand small{font-size:.75rem;color:var(--muted)}nav{display:flex;gap:13px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.92rem}nav a:hover{color:var(--green2)}.menu-btn{display:none;background:none;border:0;font-size:1.5rem}.hero{padding:70px clamp(20px,7vw,100px);display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center;background:linear-gradient(125deg,#f0f7ed,#fffdf8 70%);min-height:480px}.hero h1{font:800 clamp(2.2rem,5vw,4.3rem)/1.08 Arial,Helvetica,sans-serif;letter-spacing:-.04em;color:var(--green);max-width:720px;margin:12px 0 18px}.hero p{font-size:1.08rem;max-width:550px;color:#52645a}.hero-art{width:100%;max-height:370px}.eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.16em;color:#8b6915}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:1px solid transparent;padding:11px 17px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:700 .94rem 'DM Sans',sans-serif;cursor:pointer}.primary{background:var(--green);color:white}.primary:hover{background:var(--green2)}.ghost{border-color:#aabdb0;background:white;color:var(--green)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:28px clamp(20px,7vw,100px)}.feature,.panel{border:1px solid var(--line);border-radius:14px;background:#fff;padding:22px;box-shadow:0 6px 20px #183c2510}.feature span{font-size:1.7rem}.feature h3{margin:8px 0 4px;color:var(--green)}.feature p,.section>p{color:var(--muted)}.section{padding:66px clamp(20px,7vw,100px)}.section h2{font:800 clamp(1.8rem,3vw,2.6rem)/1.2 Arial,Helvetica,sans-serif;color:var(--green);margin:8px 0 15px}.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}.tint{background:#f1f7f1}.panel label{display:block;font-size:.86rem;font-weight:700;margin-bottom:14px}.panel input,.panel select,.panel textarea{display:block;width:100%;padding:11px 12px;margin-top:5px;border:1px solid #cbd8cf;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}.panel input:focus,.panel select:focus,.panel textarea:focus{outline:2px solid #8bb99d;border-color:var(--green2)}.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}.notice{padding:13px 15px;background:#fff5d8;border-left:4px solid var(--gold);border-radius:5px;margin:18px 0;color:#5d4b1a}.form-message{font-size:.88rem;color:var(--green2);overflow-wrap:anywhere}.form-message.error{color:var(--red)}.link-btn{background:none;border:0;text-decoration:underline;color:var(--green2);cursor:pointer;margin-top:12px;padding:5px}.checklist{padding-left:22px}.checklist li{margin:9px 0}.empty-state{padding:25px;border:1px dashed #afc6b4;border-radius:12px;color:var(--muted)}footer{padding:35px clamp(20px,7vw,100px);background:#103b2b;color:#e9f1eb}footer a{color:#ffe3a1}.footer-brand{display:flex;gap:10px;align-items:center}footer p{margin:8px 0}footer small{color:#b7cbbd}.hidden{display:none!important}.dashboard-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}.dashboard-head h2{margin:5px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}.stat{padding:20px;border-radius:12px;background:#eaf4ec;border:1px solid #d2e3d5}.stat small{display:block;color:var(--muted)}.stat strong{font:800 2rem Manrope;color:var(--green)}.dashboard-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}.panel h3{color:var(--green);margin-top:0}.table-wrap{overflow-x:auto;margin:14px 0}table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f1f7f1;color:var(--green)}td select{min-width:120px;padding:8px;border:1px solid var(--line);border-radius:6px}.small-btn{border:1px solid #adc3b2;border-radius:6px;background:#f6faf6;padding:7px 10px;color:var(--green);cursor:pointer;font-weight:700}.subline{display:block;font-size:.78rem;color:var(--muted)}.child-card,.talent-row,.notice-item,.report-row{padding:13px 0;border-bottom:1px solid var(--line)}.child-card>span{display:block;color:var(--muted)}.notice-item small{display:block;color:var(--muted)}.notice-item p{margin:5px 0}.report-row{font-size:.9rem}.report-row p{margin:4px 0}.menu-btn{color:var(--green)}@media(max-width:760px){.topbar{flex-wrap:wrap}.menu-btn{display:block}nav{display:none;width:100%;flex-direction:column;gap:0}nav.open{display:flex}nav a{padding:10px 0;border-top:1px solid var(--line)}.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{max-height:250px;grid-row:1}.feature-grid{grid-template-columns:1fr;padding-top:15px;padding-bottom:15px}.split{grid-template-columns:1fr;gap:25px}.section{padding-top:45px;padding-bottom:45px}.two{grid-template-columns:1fr;gap:0}.stats{grid-template-columns:1fr 1fr}.dashboard-columns{grid-template-columns:1fr}.dashboard-head{align-items:flex-start}.stat strong{font-size:1.6rem}}@media print{.topbar,footer,.btn,.small-btn,#portal,#admissions,.feature-grid{display:none!important}body{background:white}.section{padding:0}.panel{box-shadow:none;border:0}.dashboard-head{display:none}}
+
+
+  
+/* Enhanced public homepage */
+.brand-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#124734,#2b8059);color:#ffe4a0;font-size:1.45rem;box-shadow:0 6px 15px #12473425}
+.hero{background:radial-gradient(circle at 85% 15%,#f6df9c55,transparent 28%),linear-gradient(125deg,#eef7ef,#fffdf8 65%)}
+.hero-art{height:380px;max-height:none;object-fit:cover;border-radius:28px;box-shadow:0 22px 55px #12473422;border:8px solid #fff}
+.feature{transition:transform .2s,box-shadow .2s;border-radius:18px;min-height:185px}
+.feature:hover,.image-card:hover{transform:translateY(-4px);box-shadow:0 14px 36px #12473417}
+.feature-link{display:block;text-decoration:none;color:inherit;height:100%}
+.feature-link .explore{display:inline-block;color:var(--green2);font-size:.88rem;font-weight:800;margin-top:8px}
+.section{scroll-margin-top:100px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:22px}
+.section-kicker{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;letter-spacing:.14em;font-weight:800;color:#9a741c}
+.section-kicker:before{content:"";width:24px;height:2px;background:var(--gold)}
+.image-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.image-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 22px #183c2508;transition:transform .2s,box-shadow .2s}
+.image-card img{display:block;width:100%;height:190px;object-fit:cover;background:#edf4ed}
+.image-card-body{padding:18px}.image-card-body h3{margin:0 0 7px;color:var(--green);font-family:Arial,Helvetica,sans-serif}.image-card-body p{color:var(--muted);margin:0 0 12px}
+.tag{display:inline-block;border-radius:99px;background:#edf6ee;color:#246044;font-size:.73rem;font-weight:800;padding:5px 9px;margin-bottom:7px}
+.card-action{border:0;background:none;color:var(--green2);font-weight:800;padding:5px 0;cursor:pointer;font:700 .9rem 'DM Sans',sans-serif}
+.filter-row{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.filter-chip{border:1px solid #cbdccf;background:#fff;border-radius:99px;padding:8px 14px;color:var(--green);font-weight:700;cursor:pointer}
+.filter-chip.active,.filter-chip:hover{background:var(--green);border-color:var(--green);color:#fff}
+.calendar-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.event-card{display:flex;gap:13px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px}
+.event-date{width:60px;min-width:60px;height:70px;border-radius:12px;background:#eff6f0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--green)}
+.event-date strong{font:800 1.5rem Manrope;line-height:1.1}.event-date span{font-size:.72rem;font-weight:800;text-transform:uppercase}
+.event-card h3{font-size:1rem;margin:0 0 4px;color:var(--green)}.event-card p{font-size:.86rem;color:var(--muted);margin:0}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.stat-pill{padding:17px;border-radius:15px;background:#fff;border:1px solid var(--line)}.stat-pill strong{display:block;font:800 1.8rem Manrope;color:var(--green)}.stat-pill span{font-size:.84rem;color:var(--muted)}
+.learning-tools{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:24px}.learning-feature{position:relative;min-height:340px;border-radius:20px;overflow:hidden;background:#124734;color:#fff}
+.learning-feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.48}.learning-feature:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#103b2bee,transparent 90%)}
+.learning-feature-content{position:absolute;z-index:1;bottom:0;padding:25px}.learning-feature-content h3{font:800 1.7rem Manrope;margin:0 0 8px}.learning-feature-content p{color:#eef5ef}
+.resource-list{display:grid;gap:12px}.resource-item{display:flex;gap:13px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px}.resource-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#eff6f0;font-size:1.4rem;flex-shrink:0}.resource-item h3{margin:0;color:var(--green);font-size:1rem}.resource-item p{margin:3px 0;color:var(--muted);font-size:.86rem}
+.talent-callout{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;background:#f0f7f0;border-radius:22px;padding:25px;margin-top:25px}.talent-callout img{width:100%;height:260px;object-fit:cover;border-radius:16px}.talent-callout h3{font:800 1.7rem Manrope;color:var(--green);margin:0 0 10px}
+.notice-banner{padding:15px 18px;background:#fff5d8;border-left:4px solid var(--gold);border-radius:8px;margin:20px 0;color:#5d4b1a}
+.faq-list{display:grid;gap:10px;margin-top:20px}.faq-list details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 18px}.faq-list summary{font-weight:800;color:var(--green);cursor:pointer}.faq-list details p{color:var(--muted);margin-bottom:0}
+.search-box{max-width:430px;width:100%;padding:12px 14px;border:1px solid #cbd8cf;border-radius:10px;font:inherit}.no-results{padding:20px;border:1px dashed #b7cbbd;border-radius:12px;color:var(--muted);grid-column:1/-1}
+.cta-band{background:linear-gradient(120deg,#124734,#1f6a4c);color:#fff;border-radius:22px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta-band h2{color:#fff;margin:0 0 8px}.cta-band p{color:#e0eee4;margin:0}
+.site-footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:25px}.footer-links{display:grid;gap:7px}.footer-links a{color:#e9f1eb;text-decoration:none}.footer-links a:hover{text-decoration:underline}
+.floating-whatsapp{position:fixed;right:20px;bottom:20px;z-index:20;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#1fba66;color:#fff;text-decoration:none;font-size:1.65rem;box-shadow:0 8px 25px #0002}
+@media(max-width:980px){.topbar{flex-wrap:wrap}nav{gap:12px;flex-wrap:wrap}.image-card-grid,.calendar-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-art{height:300px}}
+@media(max-width:760px){.topbar{flex-wrap:wrap}.menu-btn{display:block}nav{display:none;width:100%;flex-direction:column;gap:0}nav.open{display:flex}nav a{padding:10px 0;border-top:1px solid var(--line)}.hero{grid-template-columns:1fr;padding-top:40px}.hero-art{grid-row:1;height:230px}.feature-grid{grid-template-columns:1fr}.split,.learning-tools,.talent-callout{grid-template-columns:1fr}.section-heading{display:block}.stat-strip{grid-template-columns:1fr 1fr}.cta-band{display:block}.image-card-grid,.calendar-list{grid-template-columns:1fr}.site-footer-grid{grid-template-columns:1fr}.section{padding-top:45px;padding-bottom:45px}}
+
+</style>
+  <link rel="manifest" href="manifest.webmanifest">
+
+<style id="deluxe-upgrade-styles">
+:root{--gold:#ffd166;--mint:#d9fff0;--ink:#152b25;--violet:#6c4ce3;--coral:#ff796f}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{background:linear-gradient(180deg,#f7fbf8 0%,#fff 42%,#f3f8ff 100%);color:#19352b}
+h1,h2,h3,p{text-wrap:pretty}
+h1,h2,.section-heading,.centered{text-align:center}
+.section{padding:clamp(52px,7vw,94px) clamp(16px,5vw,72px)}
+.section-heading{max-width:850px;margin:0 auto 34px}
+.section-heading h2{font-size:clamp(2rem,4vw,3.35rem);line-height:1.08;letter-spacing:-.04em;margin:12px 0}
+.section-heading p{max-width:700px;margin:0 auto;color:#587167;line-height:1.8}
+.hero-copy{text-align:center;max-width:980px;margin-inline:auto}
+.hero-copy h1{font-size:clamp(2.5rem,6vw,5.4rem);line-height:1.02;letter-spacing:-.055em}
+.hero-copy>p{max-width:720px;margin:22px auto;line-height:1.8}
+.learning-marquee{width:100%;overflow:hidden;margin:8px auto 26px;padding:13px 0;background:linear-gradient(90deg,#153f31,#286c50,#6746ca,#153f31);color:#fff;border-radius:999px;box-shadow:0 12px 35px #184d3530;white-space:nowrap}
+.marquee-track{display:flex;width:max-content;align-items:center;will-change:transform;animation:goldMarquee 26s linear infinite}
+.marquee-track span{font-size:clamp(1rem,2.5vw,1.45rem);font-weight:900;letter-spacing:.12em;padding-right:2rem}
+.learning-marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes goldMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}.learning-marquee{white-space:normal}}
+.deluxe-section{position:relative;isolation:isolate}
+.deluxe-grid{display:grid;gap:22px;max-width:1220px;margin:0 auto}
+.deluxe-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.deluxe-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.deluxe-card,.person-card,.lab-card{overflow:hidden;border-radius:25px;background:#fff;border:1px solid #e3eee7;box-shadow:0 12px 34px #183f2c0d;transition:transform .25s ease,box-shadow .25s ease}
+.deluxe-card:hover,.person-card:hover,.lab-card:hover{transform:translateY(-6px);box-shadow:0 20px 45px #183f2c1b}
+.deluxe-card>img{width:100%;height:220px;object-fit:cover;display:block}
+.deluxe-card-body{padding:25px;text-align:center}
+.deluxe-card h3,.person-card h3,.lab-card h3{font-size:1.35rem;margin:12px 0}
+.deluxe-card p,.person-card p,.lab-card p{color:#5c7067;line-height:1.75}
+.pill-tag{display:inline-flex;padding:7px 12px;border-radius:99px;background:#e6f8ec;color:#236342;font-size:.76rem;font-weight:850;letter-spacing:.06em}
+.glow-button,.outline-light,.text-action,.lab-filter{font:inherit;font-weight:800;cursor:pointer;border:0;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .2s,filter .2s}
+.glow-button{margin-top:10px;background:linear-gradient(135deg,#18553d,#347e58);color:white;border-radius:999px;padding:12px 18px;box-shadow:0 8px 20px #21674728}
+.glow-button:hover,.outline-light:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.night-section{background:radial-gradient(circle at 15% 5%,#354e91 0,#17284d 35%,#111d35 100%);color:#fff;border-radius:36px;margin:24px clamp(10px,2.5vw,32px);padding-inline:clamp(20px,5vw,70px)}
+.night-section .section-heading p{color:#d1d9f2}
+.night-section .eyebrow{color:#ffe08a}
+.glass-card{padding:30px;border-radius:25px;border:1px solid #ffffff28;background:linear-gradient(145deg,#ffffff18,#ffffff08);backdrop-filter:blur(10px);text-align:center}
+.glass-card h3{font-size:1.35rem}.glass-card p{color:#d6def1;line-height:1.8}
+.big-emoji{font-size:2.4rem;margin-bottom:10px}
+.outline-light{padding:11px 15px;border-radius:999px;border:1px solid #ffffff70;background:transparent;color:white;margin-top:10px}
+.person-card{text-align:center;padding-bottom:24px}
+.person-card>img{width:100%;height:235px;object-fit:cover}
+.person-card h3,.person-card p{margin-left:22px;margin-right:22px}
+.text-action{background:transparent;color:#286b4c;padding:8px 0}
+.community-section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(25px,5vw,70px);background:linear-gradient(120deg,#fff7dc,#f0fff5);border-radius:36px}
+.community-copy{text-align:center;max-width:560px;margin:auto}
+.community-copy h2{font-size:clamp(2rem,4vw,3.3rem);line-height:1.1}
+.community-copy p{color:#536a5f;line-height:1.9}
+.community-image{width:100%;height:430px;object-fit:cover;border-radius:30px;box-shadow:0 20px 50px #203c2c22}
+.community-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}
+.community-points span{padding:13px 10px;background:#fff;border:1px solid #dcebe0;border-radius:14px;font-weight:750}
+.lab-toolbar{max-width:1000px;margin:0 auto 25px;padding:22px;border-radius:22px;background:#edf5ff;border:1px solid #d8e6fa;text-align:center}
+.lab-toolbar label{display:block;font-weight:850;margin-bottom:9px}
+.lab-toolbar input{width:min(100%,620px);padding:14px 18px;border:1px solid #c6d8ee;border-radius:999px;background:white;font:inherit;outline-color:#5b78db}
+.lab-filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:15px}
+.lab-filter{padding:9px 15px;border-radius:999px;background:#fff;color:#3d5874;border:1px solid #d4e0ee}
+.lab-filter.active{background:#5445c9;color:#fff;border-color:#5445c9}
+.lab-card{padding:25px;text-align:center;background:linear-gradient(180deg,#fff,#fbfcff)}
+.lab-icon{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;margin:0 auto 14px;background:linear-gradient(135deg,#e3f7e9,#e9e6ff);font-size:2rem}
+.demo-note{text-align:center;color:#708278;font-size:.9rem;margin-top:22px}
+#portal{background:linear-gradient(135deg,#e9f8ff,#f3edff);border:1px solid #d8e6fa;border-radius:34px;margin:20px clamp(10px,2.5vw,32px);padding:clamp(25px,5vw,65px)}
+#portal>div:first-child{text-align:center}
+#portal>div:first-child h2{font-size:clamp(2rem,4vw,3.2rem)}
+#portal .checklist{display:inline-block;text-align:left;line-height:2.1}
+#loginForm{background:linear-gradient(160deg,#fff,#f7f4ff);border:1px solid #ded6fa;border-radius:26px;padding:clamp(22px,4vw,36px);box-shadow:0 18px 45px #43318e15}
+#loginForm label{display:block;color:#3d3674;font-weight:750;margin:14px 0}
+#loginForm input{width:100%;margin-top:7px;border:1px solid #d7d0f3;border-radius:13px;padding:13px;background:#fff;color:#242144}
+#loginForm .primary{background:linear-gradient(120deg,#5a42c7,#7c5be7);color:#fff;border-radius:999px}
+#dashboard{border-radius:30px;padding:clamp(20px,4vw,48px);background:linear-gradient(135deg,#f0fff5,#fff8e7);border:1px solid #d4e8d7}
+#dashboard .dashboard-head{text-align:center;justify-content:center;flex-wrap:wrap}
+#dashboardContent{margin-top:25px}
+#dashboardContent .panel,#dashboardContent .card,#dashboardContent .notice,#dashboardContent .child-card{border-radius:18px}
+#dashboard.role-admin{background:linear-gradient(135deg,#e7f0ff,#f4edff);border-color:#cfd9ff;color:#25234d}
+#dashboard.role-teacher{background:linear-gradient(135deg,#e5fff3,#e7f8ff);border-color:#bdebd9;color:#164737}
+#dashboard.role-parent{background:linear-gradient(135deg,#fff0e4,#fff8d9);border-color:#f5d9b8;color:#5b351a}
+#dashboard.role-student{background:linear-gradient(135deg,#f9eaff,#e9f5ff);border-color:#e4c7f7;color:#49245f}
+#dashboard.role-admin .dashboard-head h2{color:#4435a4}
+#dashboard.role-teacher .dashboard-head h2{color:#14784e}
+#dashboard.role-parent .dashboard-head h2{color:#a34d18}
+#dashboard.role-student .dashboard-head h2{color:#8639a9}
+footer.site-footer-deluxe,body>footer{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 0,#3a7c60 0,#174633 36%,#0a241b 100%);color:#f1fff6;padding:58px clamp(20px,6vw,90px) 24px;text-align:center}
+body>footer:before{content:"";position:absolute;left:-80px;top:-110px;width:240px;height:240px;border:1px solid #ffffff22;border-radius:50%;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05;pointer-events:none}
+body>footer .footer-brand{justify-content:center;gap:13px;font-size:1.35rem}
+body>footer p{color:#c8e4d4;line-height:1.8}
+body>footer a{color:#ffe08a!important;text-decoration:none;font-weight:750}
+body>footer a:hover{text-decoration:underline;color:#fff!important}
+.footer-bottom{max-width:1150px;margin:30px auto 0;padding-top:20px;border-top:1px solid #ffffff2b;display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap;color:#b8d6c5;font-size:.9rem}
+.footer-bottom a{color:#fff!important}
+@media(max-width:850px){.deluxe-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.community-section{grid-template-columns:1fr}.community-image{height:320px}.night-section{margin-inline:10px}}
+@media(max-width:560px){.deluxe-grid.three,.deluxe-grid.two{grid-template-columns:1fr}.deluxe-card>img,.person-card>img{height:210px}.community-points{grid-template-columns:1fr}.learning-marquee{border-radius:16px}.footer-bottom{justify-content:center}.section{padding-left:16px;padding-right:16px}}
+</style>
+
+
+<style id="vertical-page-scroll-only">
+html,body{max-width:100%;overflow-x:hidden}
+img,video,iframe,svg{max-width:100%}
+@media(max-width:560px){
+  .deluxe-grid.three,.deluxe-grid.two{grid-template-columns:minmax(0,1fr)}
+  .community-section{grid-template-columns:minmax(0,1fr)}
+  .community-image{width:100%;height:auto;max-height:360px;object-fit:cover}
+  .section,.night-section,#portal{box-sizing:border-box;max-width:100%}
+}
+</style>
+
+
+<style id="mobile-hero-fit-and-readable-text">
+/* Keep the animated slogan, but make the whole page fit the device width. */
+*,*::before,*::after{box-sizing:border-box}
+html,body{width:100%;max-width:100%;margin:0;overflow-x:hidden}
+body{overflow-wrap:break-word}
+main,header,footer,section,nav,.hero,.feature-grid,.section,.deluxe-section{max-width:100%;min-width:0}
+img{display:block;max-width:100%;height:auto}
+.hero{
+  width:100%;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:clamp(18px,3vw,35px);
+  padding:clamp(28px,5vw,70px) clamp(16px,5vw,70px);
+}
+.hero>div,.hero-copy{min-width:0;width:100%;max-width:100%}
+.hero h1,.hero-copy h1{
+  width:100%;max-width:100%;font-size:clamp(2rem,5.2vw,4.3rem);
+  line-height:1.12;letter-spacing:-.035em;overflow-wrap:break-word;
+  margin:12px auto 18px;
+}
+.hero p,.hero-copy>p{width:100%;max-width:100%;font-size:clamp(1rem,2vw,1.08rem);line-height:1.7}
+.hero-art{width:100%;height:clamp(210px,32vw,370px);max-height:none;object-fit:cover;border-radius:26px}
+.actions{justify-content:center;flex-wrap:wrap}
+.actions .btn{max-width:100%;white-space:normal;text-align:center}
+.learning-marquee{width:100%;max-width:100%;min-width:0}
+@media(max-width:760px){
+  .hero{grid-template-columns:minmax(0,1fr);text-align:center;gap:22px;padding:32px 18px}
+  .hero h1,.hero-copy h1{font-size:clamp(2rem,8vw,3rem);line-height:1.12;text-align:center}
+  .hero p,.hero-copy>p{margin:16px auto;text-align:center}
+  .hero-art{width:100%;height:clamp(190px,58vw,330px);object-fit:cover;border-radius:24px}
+  .actions{display:flex;justify-content:center;gap:10px}
+  .actions .btn{flex:1 1 190px}
+  .marquee-track span{font-size:clamp(.85rem,3.7vw,1.15rem);letter-spacing:.07em}
+}
+@media(max-width:390px){
+  .hero{padding:26px 14px}
+  .hero h1,.hero-copy h1{font-size:clamp(1.8rem,8vw,2.3rem)}
+  .actions .btn{flex-basis:100%;width:100%}
+  .learning-marquee{border-radius:16px}
+}
+</style>
+
+
+<script>
+/* School-specific tenant configuration. The database must verify membership;
+   never treat this browser value as an access-control mechanism. */
+window.SCHOOL_ID = "77777777-7777-4777-8777-777777777777";
+window.SCHOOL_SLUG = "vision-nursery-primary-school";
+window.SCHOOL_NAME = "Vision Nursery and Primary School";
+window.SCHOOL_EMAIL = "";
+window.SCHOOL_WHATSAPP = "";
+document.documentElement.dataset.school = window.SCHOOL_SLUG;
+</script>
+<style id="school-brand-theme">
+:root{--green:#315c9b;--green2:#315c9b;--gold:#e8b84d;--paper:#fff;--soft:#edf3ff;--ink:#1b2935;}
+.brand-mark{background:linear-gradient(135deg,#315c9b,#e8b84d);}
+.hero{background:linear-gradient(125deg,#edf3ff,#fff 72%);}
+.learning-marquee{background:linear-gradient(90deg,#315c9b,#e8b84d,#315c9b);}
+.primary,.glow-button{background:#315c9b;}
+.tag,.pill-tag{background:#edf3ff;color:#315c9b;}
+footer{background:#315c9b;}
+</style>
+
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark" aria-hidden="true">🌱</span><span><b>Vision Nursery and Primary School</b><small>Junior School · Kitende</small></span></a>
+  <button id="menuBtn" class="menu-btn" aria-label="Open navigation">☰</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#school-life">About</a><a href="#admissions">Admissions</a><a href="#learning-reports">Learning & reports</a><a href="#calendar">Calendar</a><a href="#library">Library</a><a href="#talent-corner">Talent corner</a><a href="#news">News</a><a href="#portal">Portal</a></nav>
+  <label class="language-picker">Language
+    <select id="siteLanguage" aria-label="Choose website language"><option value="en">English</option><option value="lg">Luganda</option><option value="sw">Kiswahili</option></select>
+  </label>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div class="hero-copy"><div class="learning-marquee" aria-label="Learn, grow, shine, discover, create, achieve and inspire">
+        <div class="marquee-track"><span>LEARN ✦ GROW ✦ SHINE ✦ DISCOVER ✦ CREATE ✦ ACHIEVE ✦ INSPIRE ✦ BELIEVE ✦ EXPLORE ✦ LEARN ✦ GROW ✦ SHINE ✦ DISCOVER ✦ CREATE ✦ ACHIEVE ✦ INSPIRE ✦ BELIEVE ✦ EXPLORE ✦</span><span aria-hidden="true">LEARN ✦ GROW ✦ SHINE ✦ DISCOVER ✦ CREATE ✦ ACHIEVE ✦ INSPIRE ✦ BELIEVE ✦ EXPLORE ✦ LEARN ✦ GROW ✦ SHINE ✦ DISCOVER ✦ CREATE ✦ ACHIEVE ✦ INSPIRE ✦ BELIEVE ✦ EXPLORE ✦</span></div>
+      </div><h1>Growing confident learners, one day at a time.</h1>
+      <p>Discover our learning community, school programmes and the services available to families.</p>
+      <div class="actions"><a class="btn primary" href="#admissions">Apply for admission</a><a class="btn ghost" href="#portal">Sign in to portal</a></div>
+    </div>
+    <img class="hero-art" src="images/school-life.svg" alt="Pupils learning together in a classroom" loading="eager">
+  </section>
+  <section class="feature-grid" aria-label="Explore school features">
+    <article class="feature"><a class="feature-link" href="#learning-reports"><span>📘</span><h3>Learning & reports</h3><p>Explore learning resources, assessment information and report-card guidance.</p><span class="explore">Explore learning →</span></a></article>
+    <article class="feature"><a class="feature-link" href="#calendar"><span>🗓️</span><h3>School calendar</h3><p>Keep up with important dates, school activities and community announcements.</p><span class="explore">View calendar →</span></a></article>
+    <article class="feature"><a class="feature-link" href="#talent-corner"><span>🌱</span><h3>Talent corner</h3><p>Celebrate creativity, sports, music, reading and pupil achievements.</p><span class="explore">Meet our talents →</span></a></article>
+  </section>
+  <section id="admissions" class="section split">
+    <div><span class="eyebrow">JOIN OUR SCHOOL</span><h2>Online admission enquiry</h2><p>Submit an enquiry. Send an admission enquiry to the school. The admissions team will contact you about the next steps.</p><div class="notice">Do not upload birth certificates or other sensitive documents until the school has approved the privacy and retention process.</div></div>
+    <form id="admissionForm" class="panel">
+      <label>Child's full name<input name="student_name" required maxlength="120"></label>
+      <div class="two"><label>Date of birth<input name="date_of_birth" type="date" required></label><label>Residence<input name="residence" required maxlength="160"></label></div>
+      <div class="two"><label>Parent/guardian name<input name="guardian_name" required maxlength="120"></label><label>Parent/guardian phone<input name="guardian_phone" required maxlength="40"></label></div>
+      <label>Parent/guardian email<input name="guardian_email" type="email" maxlength="160"></label>
+      <div class="two"><label>Class requested<select name="class_requested" required><option value="">Choose class</option><option>Baby</option><option>Middle</option><option>Top</option><option>P.1</option><option>P.2</option><option>P.3</option><option>P.4</option><option>P.5</option><option>P.6</option><option>P.7</option></select></label><label>Study arrangement<select name="study_mode" required><option value="">Choose</option><option>Day</option><option>Boarding</option></select></label></div>
+      <label>Additional notes<textarea name="notes" rows="3" maxlength="1000"></textarea></label>
+      <button class="btn primary" type="submit">Submit admission enquiry</button><p id="admissionMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </section>
+  <section id="learning-reports" class="section">
+    <div class="section-heading"><div><span class="section-kicker">LEARN · PRACTISE · ACHIEVE</span><h2>Learning & academic reports</h2><p>A supportive learning space where pupils are encouraged to grow, explore and achieve.</p></div><a class="btn ghost" href="#portal">Parent portal sign in</a></div>
+    <div class="stat-strip"><div class="stat-pill"><strong>3</strong><span>Terms per year</span></div><div class="stat-pill"><strong>7–10</strong><span>Primary learning areas</span></div><div class="stat-pill"><strong>1:1</strong><span>Support for each learner</span></div><div class="stat-pill"><strong>100%</strong><span>Growth mindset</span></div></div>
+    <div class="learning-tools"><article class="learning-feature"><img src="images/school-life.svg" alt="Pupils reading and learning" loading="lazy"><div class="learning-feature-content"><span class="tag">FEATURED</span><h3>Every learner can shine</h3><p>Use feedback, reading practice and consistent effort to build confidence throughout the term.</p><a class="btn primary" href="#library">Explore learning resources</a></div></article>
+    <div class="resource-list"><article class="resource-item"><span class="resource-icon">📊</span><div><h3>Termly report cards</h3><p>View subject performance and teacher feedback after results are published.</p><a class="card-action" href="#portal">Open parent portal →</a></div></article><article class="resource-item"><span class="resource-icon">✏️</span><div><h3>Homework & revision</h3><p>Practice reading, numeracy, science and other classroom topics.</p><a class="card-action" href="#library">Browse resources →</a></div></article><article class="resource-item"><span class="resource-icon">🎯</span><div><h3>Learning goals</h3><p>Small weekly goals help pupils develop independent study habits.</p><a class="card-action" href="#parent-resources">Parent learning tips →</a></div></article></div></div>
+    <div class="notice-banner"><strong>Website preview:</strong> This website preview uses illustrative figures and activities. Official learner records are available only through authorised school accounts.</div>
+  </section>
+
+  <section id="calendar" class="section tint"><div class="section-heading"><div><span class="section-kicker">PLAN · PARTICIPATE · PREPARE</span><h2>School calendar & events</h2><p>The school calendar helps families keep track of learning activities, meetings and celebrations. Calendar dates shown here are illustrative until confirmed by the school.</p></div></div>
+    <div class="filter-row" id="calendarFilters"><button class="filter-chip active" data-event-filter="all">All events</button><button class="filter-chip" data-event-filter="academic">Academic</button><button class="filter-chip" data-event-filter="families">Families</button><button class="filter-chip" data-event-filter="activities">Activities</button></div>
+    <div id="publicCalendar" class="calendar-list">
+      <article class="event-card" data-category="academic"><div class="event-date"><strong>05</strong><span>Nov</span></div><div><span class="tag">ACADEMIC</span><h3>Revision week begins</h3><p>Pupils review key topics and prepare for upcoming assessments.</p></div></article>
+      <article class="event-card" data-category="families"><div class="event-date"><strong>14</strong><span>Nov</span></div><div><span class="tag">FAMILIES</span><h3>Parent consultation day</h3><p>Families meet teachers to discuss learner progress and support.</p></div></article>
+      <article class="event-card" data-category="activities"><div class="event-date"><strong>21</strong><span>Nov</span></div><div><span class="tag">ACTIVITIES</span><h3>Talent and sports showcase</h3><p>Celebrate creativity, teamwork and effort across the school community.</p></div></article>
+      <article class="event-card" data-category="academic"><div class="event-date"><strong>28</strong><span>Nov</span></div><div><span class="tag">ACADEMIC</span><h3>End-of-term assessment</h3><p>Assessment dates are confirmed by the school each term.</p></div></article>
+      <article class="event-card" data-category="families"><div class="event-date"><strong>04</strong><span>Dec</span></div><div><span class="tag">FAMILIES</span><h3>Report collection guidance</h3><p>Families receive guidance on report publication and collection.</p></div></article>
+      <article class="event-card" data-category="activities"><div class="event-date"><strong>10</strong><span>Dec</span></div><div><span class="tag">ACTIVITIES</span><h3>Closing and celebration</h3><p>Celebrate learning, participation and achievements from the term.</p></div></article>
+    </div><p class="subline">Calendar dates are illustrative until the school confirms its official schedule.</p>
+  </section>
+
+  <section id="library" class="section"><div class="section-heading"><div><span class="section-kicker">READ · PRACTISE · DISCOVER</span><h2>Library & learning resources</h2><p>Explore reading, numeracy, science and creative activities for independent learning.</p></div></div>
+    <input class="search-box" id="resourceSearch" type="search" placeholder="Search books, subjects or activities…" aria-label="Search learning resources">
+    <div class="filter-row" id="resourceFilters"><button class="filter-chip active" data-resource-filter="all">All resources</button><button class="filter-chip" data-resource-filter="reading">Reading</button><button class="filter-chip" data-resource-filter="numeracy">Numeracy</button><button class="filter-chip" data-resource-filter="science">Science</button><button class="filter-chip" data-resource-filter="creative">Creative</button></div>
+    <div class="image-card-grid" id="resourceGrid">
+      <article class="image-card" data-resource="reading" data-search="reading story books nursery literacy"><img src="images/school-life.svg" alt="Library bookshelves" loading="lazy"><div class="image-card-body"><span class="tag">READING</span><h3>Storytime & early literacy</h3><p>Activity idea: read a story and tell someone its beginning, middle and ending.</p><button class="card-action demo-detail" data-title="Storytime & early literacy" data-detail="Choose an age-appropriate story. Ask the learner to name the characters, describe what happened and share a favourite part.">View activity →</button></div></article>
+      <article class="image-card" data-resource="numeracy" data-search="mathematics numbers counting numeracy"><img src="images/school-life.svg" alt="Teacher helping pupils" loading="lazy"><div class="image-card-body"><span class="tag">NUMERACY</span><h3>Numbers in everyday life</h3><p>Practise counting, comparing quantities and solving simple word problems.</p><button class="card-action demo-detail" data-title="Numbers in everyday life" data-detail="Use safe household objects to count and compare. Older pupils can write a word problem and show the solution steps.">View activity →</button></div></article>
+      <article class="image-card" data-resource="science" data-search="science nature plants observation experiment"><img src="images/school-life.svg" alt="Young plants growing" loading="lazy"><div class="image-card-body"><span class="tag">SCIENCE</span><h3>Discover plants around us</h3><p>Observe a plant, draw it and describe what it needs to grow.</p><button class="card-action demo-detail" data-title="Discover plants around us" data-detail="Observe a plant without damaging it. Draw visible parts and record what you notice about light, water and growth.">View activity →</button></div></article>
+      <article class="image-card" data-resource="creative" data-search="art drawing creativity craft design"><img src="images/school-life.svg" alt="Colourful art materials" loading="lazy"><div class="image-card-body"><span class="tag">CREATIVE</span><h3>Make and explain</h3><p>Create a drawing or craft and explain the idea behind it.</p><button class="card-action demo-detail" data-title="Make and explain" data-detail="Use safe reusable materials to create an artwork. Give it a title and explain the colours, shapes and idea.">View activity →</button></div></article>
+      <article class="image-card" data-resource="reading" data-search="vocabulary spelling writing language"><img src="images/school-life.svg" alt="Notebook and pen" loading="lazy"><div class="image-card-body"><span class="tag">LANGUAGE</span><h3>Word of the week</h3><p>Learn a new word, use it in a sentence and draw what it means.</p><button class="card-action demo-detail" data-title="Word of the week" data-detail="Choose a word suitable for the pupil's level. Discuss its meaning, use it in an original sentence and practise spelling it.">View activity →</button></div></article>
+      <article class="image-card" data-resource="science" data-search="environment recycling sustainability school garden"><img src="images/school-life.svg" alt="Green garden" loading="lazy"><div class="image-card-body"><span class="tag">ENVIRONMENT</span><h3>Care for our environment</h3><p>Identify one way to keep the classroom or compound clean.</p><button class="card-action demo-detail" data-title="Care for our environment" data-detail="Discuss sorting rubbish safely, saving water and caring for plants. Choose one helpful action for the week.">View activity →</button></div></article>
+    </div><p id="resourceNoResults" class="no-results hidden">No resources match your search. Try another word or category.</p>
+  </section>
+
+  <section id="talent-corner" class="section tint"><div class="section-heading"><div><span class="section-kicker">CREATE · PLAY · SHINE</span><h2>Talent corner</h2><p>Celebrate creativity, sport, reading, public speaking and practical skills across our learning community.</p></div><a class="btn ghost" href="#portal">Family portal</a></div>
+    <div class="image-card-grid">
+      <article class="image-card"><img src="images/school-life.svg" alt="Children doing a creative activity" loading="lazy"><div class="image-card-body"><span class="tag">CREATIVITY</span><h3>Young artists</h3><p>A showcase of drawings, crafts and imaginative projects.</p><button class="card-action demo-detail" data-title="Young artists" data-detail="The gallery can feature approved learner artwork and projects, with parent or guardian consent.">Explore showcase →</button></div></article>
+      <article class="image-card"><img src="images/school-life.svg" alt="Children playing sport" loading="lazy"><div class="image-card-body"><span class="tag">SPORTS</span><h3>Teamwork & sports</h3><p>Celebrate teamwork, fitness, fair play and participation.</p><button class="card-action demo-detail" data-title="Teamwork & sports" data-detail="Celebrate participation, fair play, effort and teamwork—not only winning. This activity information is provided as a learning guide.">Explore showcase →</button></div></article>
+      <article class="image-card"><img src="images/school-life.svg" alt="Child enjoying a learning activity" loading="lazy"><div class="image-card-body"><span class="tag">CONFIDENCE</span><h3>Reading & speaking</h3><p>Reading aloud, storytelling, poetry and presentations build confidence.</p><button class="card-action demo-detail" data-title="Reading & speaking" data-detail="Learners can practise reading aloud, storytelling and presentations. Get permission before sharing identifiable pupil photos or videos.">Explore showcase →</button></div></article>
+    </div><div class="talent-callout"><div><span class="section-kicker">CELEBRATE EVERY STRENGTH</span><h3>Every child has something valuable to share.</h3><p>Parents can sign in to view private, approved talent clips when the school has uploaded them.</p><a class="btn primary" href="#portal">Sign in to view family content</a></div><img src="images/school-life.svg" alt="Pupils learning together" loading="lazy"></div>
+  </section>
+
+  <section id="school-life" class="section"><div class="section-heading"><div><span class="section-kicker">OUR COMMUNITY</span><h2>Life at Vision Nursery and Primary School</h2><p>A welcoming learning community where curiosity, kindness and consistent effort help children develop.</p></div></div><div class="image-card-grid">
+    <article class="image-card"><img src="images/school-life.svg" alt="Classroom learning environment" loading="lazy"><div class="image-card-body"><h3>Active classrooms</h3><p>Children learn by asking questions, practising skills and working together.</p></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Teacher supporting learners" loading="lazy"><div class="image-card-body"><h3>Supportive teaching</h3><p>Teachers guide learners through practice, feedback and encouragement.</p></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Children outdoors" loading="lazy"><div class="image-card-body"><h3>Growing together</h3><p>Activities help pupils develop teamwork, responsibility and confidence.</p></div></article>
+  </div></section>
+
+  <section id="clubs" class="section tint"><div class="section-heading"><div><span class="section-kicker">INTERESTS · SKILLS · FRIENDSHIP</span><h2>Clubs & enrichment</h2><p>Clubs give pupils opportunities to explore interests beyond the daily lesson.</p></div></div><div class="image-card-grid">
+    <article class="image-card"><img src="images/school-life.svg" alt="Books for a reading club" loading="lazy"><div class="image-card-body"><span class="tag">READING</span><h3>Reading club</h3><p>Build fluency, vocabulary and a love of stories.</p><button class="card-action demo-detail" data-title="Reading club" data-detail="Read a section, discuss the main idea and recommend the book to a friend.">Explore activity →</button></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Art and craft materials" loading="lazy"><div class="image-card-body"><span class="tag">ART</span><h3>Art & craft club</h3><p>Explore colour, design and creative expression.</p><button class="card-action demo-detail" data-title="Art & craft club" data-detail="Create a poster about kindness or environmental care using safe materials.">Explore activity →</button></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Outdoor sports activity" loading="lazy"><div class="image-card-body"><span class="tag">SPORTS</span><h3>Sports & games</h3><p>Practise movement, teamwork, resilience and respectful competition.</p><button class="card-action demo-detail" data-title="Sports & games" data-detail="Take part in an age-appropriate team relay focused on encouragement and safe participation.">Explore activity →</button></div></article>
+  </div></section>
+
+  <section id="parent-resources" class="section"><div class="section-heading"><div><span class="section-kicker">SCHOOL & HOME TOGETHER</span><h2>Parent resources</h2><p>Simple ways families can support learning, routines and communication between home and school.</p></div></div><div class="image-card-grid">
+    <article class="image-card"><img src="images/school-life.svg" alt="Adult reading with a child" loading="lazy"><div class="image-card-body"><h3>Make time for reading</h3><p>Set aside a short regular reading time and ask your child what they understood.</p></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Learners working on activities" loading="lazy"><div class="image-card-body"><h3>Build a study routine</h3><p>Choose a calm place, prepare materials and break homework into manageable tasks.</p></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Children taking part in activities" loading="lazy"><div class="image-card-body"><h3>Encourage effort</h3><p>Celebrate improvement, perseverance, kindness and asking for help.</p></div></article>
+  </div></section>
+
+  <section id="news" class="section tint"><div class="section-heading"><div><span class="section-kicker">UPDATES & ANNOUNCEMENTS</span><h2>School news</h2><p>School news keeps families informed about learning highlights, activities and important reminders.</p></div></div><div class="image-card-grid">
+    <article class="image-card"><img src="images/school-life.svg" alt="Classroom learning" loading="lazy"><div class="image-card-body"><span class="tag">LEARNING</span><h3>Learning through participation</h3><p>Classroom discussions help learners share ideas and build confidence.</p><small class="subline">School news and learning highlights</small></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Outdoor school activities" loading="lazy"><div class="image-card-body"><span class="tag">SCHOOL LIFE</span><h3>Growing through teamwork</h3><p>Team activities help learners develop cooperation and communication skills.</p><small class="subline">School news and learning highlights</small></div></article>
+    <article class="image-card"><img src="images/school-life.svg" alt="Library books" loading="lazy"><div class="image-card-body"><span class="tag">READING</span><h3>Discover new stories</h3><p>Regular reading helps learners build vocabulary and imagination.</p><small class="subline">School news and learning highlights</small></div></article>
+  </div></section>
+
+  <section id="faq" class="section"><div class="section-heading"><div><span class="section-kicker">QUICK ANSWERS</span><h2>Frequently asked questions</h2><p>Helpful information for families exploring the website.</p></div></div><div class="faq-list">
+    <details><summary>How do I apply for admission?</summary><p>Complete the online admission enquiry form. The school will review the information and contact you about next steps.</p></details>
+    <details><summary>How can I view my child's report card?</summary><p>Sign in with the parent account issued by the school. Only published reports should be available to parents.</p></details>
+    <details><summary>Are the dates and activities official?</summary><p>Events, learning cards and news in this website preview are illustrative. Confirm official information with the school.</p></details>
+    <details><summary>Can I view talent videos without signing in?</summary><p>Private family talent clips should only be available through the secure parent portal. Public media should be approved with appropriate consent.</p></details>
+  </div></section>
+  <section class="section"><div class="cta-band"><div><h2>Ready to connect with our school?</h2><p>Send an admission enquiry or sign in to access your school portal.</p></div><div class="actions"><a class="btn ghost" href="#admissions">Apply for admission</a><a class="btn" style="background:#f5d67f;color:#173f2e" href="#portal">Open portal</a></div></div></section>
+  <section id="portal" class="section split">
+    <div><span class="eyebrow">SECURE SCHOOL ACCESS</span><h2>Portal sign in</h2><p>Use the account created or invited by the school. Parents should only see children linked to their account.</p><ul class="checklist"><li>Administrator dashboard</li><li>Teacher class and attendance tools</li><li>Parent reports and notifications</li><li>Private talent clips</li></ul></div>
+    <form id="loginForm" class="panel">
+      <label>Email address<input name="email" type="email" autocomplete="username" required></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn primary" type="submit">Sign in</button><button id="resetPassword" type="button" class="link-btn">Forgot password?</button>
+      <p id="loginMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </section>
+  <section id="dashboard" class="section hidden">
+    <div class="dashboard-head"><div><span class="eyebrow">PRIVATE PORTAL</span><h2 id="welcomeTitle">Dashboard</h2><p id="roleLabel"></p></div><button id="signOut" class="btn ghost">Sign out</button></div>
+    <div id="dashboardContent"></div>
+  </section>
+</main>
+
+<section id="learning-tools" class="section deluxe-section">
+  <div class="section-heading centered"><span class="eyebrow">LEARNING TOOLS</span><h2>Practice, print and learn at home</h2><p>Explore printable learning materials and reading activities to support learning at home.</p></div>
+  <div class="deluxe-grid two">
+    <article class="panel material-card">
+      <div class="material-icon">📝</div><h3>Mathematics practice</h3>
+      <p>Primary-level practice on addition, subtraction, multiplication and word problems.</p>
+      <div class="printable-sheet" id="mathWorksheet">
+        <h2>SEEDS OF GOLD JUNIOR SCHOOL</h2><h3>Mathematics Practice Sheet</h3>
+        <p><b>Name:</b> ____________________ <b>Class:</b> __________ <b>Date:</b> __________</p>
+        <ol><li>245 + 138 = __________</li><li>500 − 276 = __________</li><li>12 × 8 = __________</li><li>A farmer has 36 mangoes and shares them equally among 4 children. How many does each child get?</li><li>Write the next three numbers: 5, 10, 15, ____, ____, ____.</li></ol>
+        <p><b>Teacher's comment:</b> __________________________________________</p>
+        <small>Practice activities covering addition, subtraction, multiplication and word problems.</small>
+      </div>
+      <button class="btn primary print-material" data-print="mathWorksheet">Print mathematics sheet</button>
+    </article>
+    <article class="panel material-card">
+      <div class="material-icon">📖</div><h3>Reading document with voice</h3>
+      <p>Read the short passage below or use the listen button to hear the browser read it aloud.</p>
+      <div class="reading-document" id="voiceDocument">
+        <h3>The Little Seed — A Reading Passage</h3>
+        <p>One morning, Amina planted a little seed in the school garden. She covered it gently with soil and gave it some water. Each day, she visited the garden and checked the soil. After some days, a tiny green shoot appeared. Amina was excited. She learned that plants need water, air, sunlight and care to grow. She shared the story with her classmates and encouraged them to look after the school garden.</p>
+        <p><b>Think about it:</b> What did Amina plant? What helped the seed grow? How can you care for a plant?</p>
+      </div>
+      <div class="voice-controls"><button class="btn primary" id="readDocument" type="button">🔊 Listen to document</button><button class="btn ghost" id="stopReading" type="button">Stop voice</button></div>
+      <p class="small-note" id="voiceStatus" aria-live="polite">Voice uses the speech voices available on the visitor's device/browser.</p>
+    </article>
+  </div>
+</section>
+
+<section id="teacher-quizzes" class="section deluxe-section tint">
+  <div class="section-heading centered"><span class="eyebrow">TEACHER-CREATED PRACTICE</span><h2>Quizzes and classroom questions</h2><p>Explore practice questions prepared by the teaching team. Try a question and share a learning reaction.</p></div>
+  <div class="deluxe-grid two">
+    <div class="panel">
+      <h3>Practice quiz</h3>
+      <p>Try a question, check your answer and share a learning reaction.</p>
+    </div>
+    <div class="panel"><h3>Available practice quiz</h3><div id="quizList"><p class="small-note">New practice questions will appear here when teachers publish them.</p></div></div>
+  </div>
+  <div class="panel quiz-community"><h3>Quiz community</h3><p>React to the quiz or add a learning comment.</p>
+    <div class="reaction-row" aria-label="Quiz reactions"><button type="button" class="reaction" data-reaction="👍">👍 <span>0</span></button><button type="button" class="reaction" data-reaction="❤️">❤️ <span>0</span></button><button type="button" class="reaction" data-reaction="👏">👏 <span>0</span></button><button type="button" class="reaction" data-reaction="😊">😊 <span>0</span></button></div>
+    <form id="quizCommentForm"><label>Your name<input id="commentName" placeholder="Your name" required></label><label>Comment<textarea id="commentText" rows="3" placeholder="Share a helpful comment…" required></textarea></label><button class="btn primary" type="submit">Post comment</button></form>
+    <div id="quizComments" class="comment-list" aria-live="polite"></div>
+  </div>
+  <p class="demo-note">Public practice area. Quiz posts and community responses in this preview are stored in this browser only.</p>
+</section>
+
+<section id="parent-alert-demo" class="section deluxe-section">
+  <div class="section-heading centered"><span class="eyebrow">PARENT PORTAL · EARLY SUPPORT</span><h2>Early learning warning system</h2><p>Parents can receive an alert when a learner needs extra support in a subject.</p></div>
+  <div class="panel warning-demo">
+    <div class="warning-header"><span class="warning-symbol">⚠️</span><div><h3>Learning progress alert (illustrative example)</h3><p>Illustrative learner · Term 2</p></div><span class="warning-label">ILLUSTRATIVE</span></div>
+    <div class="warning-subject"><div><b>Mathematics</b><small>Recent assessment average: 38%</small></div><strong>Needs support</strong></div>
+    <div class="progress-track"><span style="width:38%"></span></div>
+    <p>Suggested next step: arrange a discussion with the class teacher, review recent topics and agree on a short support plan.</p>
+    <div class="warning-subject"><div><b>English</b><small>Recent assessment average: 72%</small></div><strong class="good-status">Progressing</strong></div>
+    <div class="progress-track green-track"><span style="width:72%"></span></div>
+    <p class="small-note">Illustrative example only. Actual learner progress is available to authorised parents through the portal.</p>
+  </div>
+</section>
+
+
+  <section id="admissions-guide" class="section deluxe-section">
+    <div class="section-heading centered"><span class="eyebrow">YOUR JOURNEY STARTS HERE</span><h2>Admissions made clear and welcoming</h2><p>Learn about joining our school, preparing for the first day, and partnering with teachers to help every learner settle in.</p></div>
+    <div class="deluxe-grid three">
+      <article class="deluxe-card"><img src="images/school-life.svg" alt="Children learning together"><div class="deluxe-card-body"><span class="pill-tag">01 · Enquire</span><h3>Talk to our school</h3><p>Tell us the class you are interested in and ask about available places, school routines, required documents and next steps.</p><button class="glow-button demo-detail" data-title="Admission enquiry checklist" data-detail="Demo checklist: learner's full name, date of birth, class requested, parent or guardian contact, previous school where applicable, and any school-requested documents. Confirm the official requirements with the school.">View enquiry checklist</button></div></article>
+      <article class="deluxe-card"><img src="images/school-life.svg" alt="Books and school supplies"><div class="deluxe-card-body"><span class="pill-tag">02 · Prepare</span><h3>Get ready for school</h3><p>Prepare the learner's school materials and ask staff for the current uniform, timetable, meal and transport guidance.</p><button class="glow-button demo-detail" data-title="First-day preparation" data-detail="Sample preparation list: confirm reporting date, label personal items, pack approved learning materials, save the school's contact details, and tell the class teacher about any important learning support needs.">Open preparation list</button></div></article>
+      <article class="deluxe-card"><img src="images/school-life.svg" alt="Teacher helping pupils"><div class="deluxe-card-body"><span class="pill-tag">03 · Connect</span><h3>Stay connected</h3><p>Use the parent portal for approved reports and school updates. Contact the school when you need help accessing your account.</p><a class="glow-button" href="#portal">Go to portal</a></div></article>
+    </div>
+  </section>
+
+  <section id="wellbeing" class="section deluxe-section night-section">
+    <div class="section-heading centered"><span class="eyebrow">SAFE · HEALTHY · INCLUDED</span><h2>A caring environment for every learner</h2><p>Children learn best when they feel safe, respected, encouraged and ready to participate.</p></div>
+    <div class="deluxe-grid two">
+      <article class="glass-card"><div class="big-emoji">💚</div><h3>Wellbeing and belonging</h3><p>We encourage kindness, respectful communication, positive friendships and asking a trusted adult for help when something feels wrong.</p><button class="outline-light demo-detail" data-title="Learner wellbeing" data-detail="This is a sample school information panel. A school-approved wellbeing policy should describe trusted contacts, reporting channels, confidentiality limits and how concerns are followed up.">Explore wellbeing guidance</button></article>
+      <article class="glass-card"><div class="big-emoji">🛡️</div><h3>Digital and personal safety</h3><p>Help children protect personal information, use devices responsibly, travel safely and speak to a trusted adult about concerns.</p><button class="outline-light demo-detail" data-title="Safety reminder" data-detail="Never share passwords or private pupil details publicly. Report safety concerns directly to an authorised school staff member. This demonstration content is not a replacement for the school's official safeguarding policy.">Open safety reminders</button></article>
+      <article class="glass-card"><div class="big-emoji">🌱</div><h3>Learning at every pace</h3><p>Celebrate effort, notice progress and work with teachers when a learner needs additional encouragement or support.</p><button class="outline-light demo-detail" data-title="Supporting progress" data-detail="Families can support learning by asking what was learned today, reading together, praising effort and discussing concerns with the class teacher.">Family support ideas</button></article>
+      <article class="glass-card"><div class="big-emoji">🤝</div><h3>Respect and responsibility</h3><p>Practice honesty, care for school property, teamwork and respect for classmates, staff and visitors.</p><button class="outline-light demo-detail" data-title="Our shared values" data-detail="Sample values: respect, responsibility, curiosity, honesty, teamwork and care. Replace these with the school's formally approved values if they differ.">See our values</button></article>
+    </div>
+  </section>
+
+  <section id="staff-team" class="section deluxe-section">
+    <div class="section-heading centered"><span class="eyebrow">PEOPLE WHO HELP YOU GROW</span><h2>Learning is a team effort</h2><p>Teachers, school leaders, families and support staff all play a part in creating a positive learning experience.</p></div>
+    <div class="deluxe-grid three">
+      <article class="person-card"><img src="images/school-life.svg" alt="Educator working at a desk"><h3>Class teachers</h3><p>Guide lessons, monitor learning, encourage participation and communicate progress.</p><button class="text-action demo-detail" data-title="Class teacher responsibilities" data-detail="Sample responsibilities include lesson preparation, attendance recording, classroom support and communicating approved learning updates to families.">Learn more ↗</button></article>
+      <article class="person-card"><img src="images/school-life.svg" alt="Professional staff member"><h3>School leadership</h3><p>Coordinate school operations, support teaching quality and help families find the right contact.</p><button class="text-action demo-detail" data-title="School leadership" data-detail="Contact the school office for current leadership names, roles, office hours and official contact channels. This page intentionally uses no invented staff identities.">View contact guidance ↗</button></article>
+      <article class="person-card"><img src="images/school-life.svg" alt="Adult reading with a child"><h3>Families and guardians</h3><p>Encourage reading, routines, attendance and communication between home and school.</p><button class="text-action demo-detail" data-title="Partnering with families" data-detail="Regular communication, consistent routines and a supportive reading environment can help children feel ready to learn.">Family partnership tips ↗</button></article>
+    </div>
+  </section>
+
+  <section id="community" class="section deluxe-section community-section">
+    <div class="community-copy"><span class="eyebrow">GROWING TOGETHER</span><h2>A school connected to its community</h2><p>Learning becomes richer when children connect classroom ideas with their families, neighbourhood, nature, creativity and service to others.</p><div class="community-points"><span>🌍 Community awareness</span><span>🌿 Care for the environment</span><span>🎨 Creativity and culture</span><span>💬 Family participation</span></div><button class="glow-button demo-detail" data-title="Community participation" data-detail="Sample ideas include a reading morning, school garden activity, careers conversation, culture day or family learning workshop. Activities should be approved and scheduled by the school.">Explore participation ideas</button></div>
+    <img class="community-image" src="images/school-life.svg" alt="Children participating in an outdoor activity">
+  </section>
+
+  <section id="digital-lab" class="section deluxe-section">
+    <div class="section-heading centered"><span class="eyebrow">DISCOVER · PRACTISE · CREATE</span><h2>The digital learning lab</h2><p>Explore learning activities that encourage curiosity, problem-solving and independent practice.</p></div>
+    <div class="lab-toolbar"><label for="labSearch">Search activities</label><input id="labSearch" type="search" placeholder="Try reading, maths, science or creativity…"><div class="lab-filters" role="group" aria-label="Filter learning activities"><button class="lab-filter active" data-lab-filter="all">All</button><button class="lab-filter" data-lab-filter="reading">Reading</button><button class="lab-filter" data-lab-filter="maths">Maths</button><button class="lab-filter" data-lab-filter="science">Science</button><button class="lab-filter" data-lab-filter="creative">Creative</button></div></div>
+    <div class="deluxe-grid three" id="labGrid">
+      <article class="lab-card" data-category="reading" data-search="reading words stories vocabulary"><div class="lab-icon">📚</div><h3>Story explorers</h3><p>Practise reading, describe characters and retell a story in your own words.</p><button class="text-action demo-detail" data-title="Story explorers" data-detail="Demo activity: read a short age-appropriate story, name the main character, describe the setting and explain what happened first, next and last.">Start activity ↗</button></article>
+      <article class="lab-card" data-category="maths" data-search="maths numbers counting patterns"><div class="lab-icon">🔢</div><h3>Number challenge</h3><p>Build confidence with counting, number patterns and everyday problem-solving.</p><button class="text-action demo-detail" data-title="Number challenge" data-detail="Demo activity: count 12 objects, group them into sets of 3, and explain how you know there are four groups. Teachers should adapt difficulty to the learner's level.">Start activity ↗</button></article>
+      <article class="lab-card" data-category="science" data-search="science plants water nature observe"><div class="lab-icon">🔬</div><h3>Little scientists</h3><p>Observe plants, weather and everyday materials; ask questions and record what changes.</p><button class="text-action demo-detail" data-title="Little scientists" data-detail="Demo activity: observe a plant over several days, draw what you see and discuss what plants need. Any experiment should be age-appropriate and supervised.">Start activity ↗</button></article>
+      <article class="lab-card" data-category="creative" data-search="creative art drawing music imagination"><div class="lab-icon">🎨</div><h3>Creative studio</h3><p>Use drawing, rhythm, storytelling or craft to express an original idea.</p><button class="text-action demo-detail" data-title="Creative studio" data-detail="Demo activity: create a picture of a helpful community and describe three details in the artwork.">Start activity ↗</button></article>
+      <article class="lab-card" data-category="maths" data-search="measurement shapes geometry compare"><div class="lab-icon">📐</div><h3>Shape detectives</h3><p>Find shapes around you and compare size, sides and simple measurements.</p><button class="text-action demo-detail" data-title="Shape detectives" data-detail="Demo activity: find three rectangles and three circles around you. Describe one way they are similar or different.">Start activity ↗</button></article>
+      <article class="lab-card" data-category="reading" data-search="writing spelling words journal"><div class="lab-icon">✍️</div><h3>My mini journal</h3><p>Write or draw one thing you learned today and one question you still have.</p><button class="text-action demo-detail" data-title="My mini journal" data-detail="Demo activity: complete the sentences 'Today I learned…' and 'I would like to know…'. Younger learners can draw and explain their ideas aloud.">Start activity ↗</button></article>
+    </div><p id="labEmpty" class="empty-state" hidden>No activities match that search. Try another word or category.</p>
+    <p class="demo-note">These are demonstration activities. Teachers should confirm that each activity matches the current curriculum and learner level.</p>
+  </section>
+
+<footer><div class="footer-brand"><span class="brand-mark" aria-hidden="true">🌱</span><b>Vision Nursery and Primary School</b></div><p>School information portal</p><p><a id="emailLink" href="school-office@example.com">Email the school</a> · </p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+
+/*
+  Paste your Supabase Project URL and publishable/anon key from:
+  Supabase Dashboard > Project Settings > API.
+  NEVER put a service_role key or database password in browser JavaScript.
+*/
+window.SUPABASE_URL = "https://wjxrjgtpsqwkkrxkyusv.supabase.co";
+window.SUPABASE_ANON_KEY = "sb_publishable_N92sz6ydOoYDG84bSeErEA_bZwa2dex";
+window.SCHOOL_EMAIL = "";
+window.SCHOOL_WHATSAPP = ""; // digits only, country code included
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_ANON_KEY
+);
+
+</script>
+
+<script>
+
+  const CACHE='vision-nursery-primary-school-shell-v1';const FILES=['./','./index.html','./assets/style.css','./assets/school-mark.svg','./assets/school-illustration.svg','./manifest.webmanifest'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;e.respondWith(caches.match(e.request).then(cached=>cached||fetch(e.request).catch(()=>caches.match('./index.html'))));});
+
+(() => {
+  const configured = window.SUPABASE_URL?.startsWith("https://") &&
+    window.SUPABASE_ANON_KEY && !window.SUPABASE_ANON_KEY.includes("PASTE_");
+  const db = configured && window.supabase
+    ? window.supabase.createClient(window.SUPABASE_URL, window.SUPABASE_ANON_KEY, {
+        auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
+      }) : null;
+  const $ = (s) => document.querySelector(s);
+  const say = (id, message, bad=false) => { const el=$(id); if(el){el.textContent=message;el.classList.toggle("error",bad);} };
+  const safe = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const ready = () => { if(!db) { alert("The school portal is temporarily unavailable. Please try again later or contact the school."); return false; } return true; };
+  const roleNames = {admin:"Administrator",teacher:"Teacher",parent:"Parent"};
+  $("#menuBtn").addEventListener("click",()=>$("#nav").classList.toggle("open"));
+  $("#emailLink").href = window.SCHOOL_EMAIL?.includes("@") ? `mailto:${window.SCHOOL_EMAIL}` : "mailto:";
+  $("#emailLink").textContent = window.SCHOOL_EMAIL?.includes("@") ? window.SCHOOL_EMAIL : "Email the school";
+  if (/^\d{10,15}$/.test(window.SCHOOL_WHATSAPP || "")) $("#whatsappLink").href = `https://wa.me/${window.SCHOOL_WHATSAPP}`;
+
+  $("#admissionForm").addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (!ready()) return;
+  const form = e.currentTarget;
+  const f = new FormData(form);
+  const button = form.querySelector('button');
+  const orig = button ? button.textContent : '';
+  try {
+    if (button) { button.disabled = true; button.textContent = 'Submitting...'; }
+    say("#admissionMessage", "Submitting your enquiry...", "info");
+    const payload = Object.fromEntries(f.entries());
+    if (!window.SCHOOL_ID) throw new Error("This school website is not fully configured. Please contact the school.");
+    payload.school_id = window.SCHOOL_ID;
+    if (payload.notes) {
+      payload.additional_notes = payload.notes;
+      delete payload.notes;
+    }
+    const { error } = await supabaseClient.from('admission_enquiries').insert([payload]);
+    if (error) throw error;
+    say("#admissionMessage", "✅ Thank you! Your enquiry has been received. We will contact you soon.", "success");
+    form.reset();
+  } catch (err) {
+    say("#admissionMessage", "❌ " + (err.message || err), "error");
+  } finally {
+    if (button) { button.disabled = false; button.textContent = orig; }
+  }
+});
+
+  
+$("#loginForm").addEventListener("submit", async e => {
+  e.preventDefault();
+
+  if (!ready()) return;
+
+  const form = e.currentTarget;
+  const f = new FormData(form);
+  const email = String(f.get("email") || "").trim();
+  const password = String(f.get("password") || "");
+  const button = form.querySelector('button[type="submit"], button:not([type])');
+
+  try {
+    say("#loginMessage", "Signing in…");
+
+    if (button) {
+      button.disabled = true;
+      button.textContent = "Signing in…";
+    }
+
+    const { data, error } = await db.auth.signInWithPassword({
+      email,
+      password
+    });
+
+    if (error) {
+      console.error("Supabase sign-in error:", error);
+      say("#loginMessage", error.message, true);
+      return;
+    }
+
+    console.log("Supabase sign-in succeeded:", data.user?.id);
+
+    await renderDashboard(data.user);
+
+  } catch (err) {
+    console.error("Unexpected sign-in error:", err);
+    say(
+      "#loginMessage",
+      "Sign-in encountered an error: " + (err.message || "Unknown error"),
+      true
+    );
+  } finally {
+    if (button) {
+      button.disabled = false;
+      button.textContent = "Sign In";
+    }
+  }
+});
+
+  $("#resetPassword").addEventListener("click", async () => {
+  if (!ready()) return;
+  const email = document.querySelector('#loginForm input[name="email"]').value.trim();
+  if (!email) {
+    say("#loginMessage", "Enter your email address first.", true);
+    return;
+  }
+  try {
+    say("#loginMessage", "Sending password-reset email...");
+    const { error } = await db.auth.resetPasswordForEmail(email, {
+      redirectTo: window.location.origin + window.location.pathname
+    });
+    if (error) throw error;
+    say("#loginMessage", "If the account exists, a password-reset link will be sent to your email.");
+  } catch (error) {
+    console.error("Password reset error:", error);
+    say("#loginMessage", error.message || "Could not request password reset.", true);
+  }
+});
+$("#signOut").addEventListener("click", async () => {
+  if (!db) return;
+  const { error } = await db.auth.signOut();
+  if (error) {
+    say("#roleLabel", "Could not sign out: " + error.message, true);
+    return;
+  }
+  $("#dashboard").classList.add("hidden");
+  $("#portal").classList.remove("hidden");
+  $("#dashboardContent").innerHTML = "";
+  $("#loginForm").reset();
+  say("#loginMessage", "You have signed out.");
+});
+
+async function renderDashboard(user) {
+    $("#portal").classList.add("hidden"); $("#dashboard").classList.remove("hidden");
+    $("#welcomeTitle").textContent = "Your dashboard"; $("#roleLabel").textContent = "Loading account permissions…";
+    const {data:membership,error:membershipError}=await db.from("school_memberships")
+      .select("school_role").eq("user_id",user.id).eq("school_id",window.SCHOOL_ID)
+      .eq("is_active",true).maybeSingle();
+    if(membershipError || !membership) {
+      $("#roleLabel").textContent="School access not assigned";
+      $("#dashboardContent").innerHTML='<div class="notice">This account has not been assigned an active role at this school. Please contact the school administrator.</div>';
+      await db.auth.signOut();
+      return;
+    }
+    const {data:profile}=await db.from("profiles").select("display_name").eq("id",user.id).maybeSingle();
+    const role=membership.school_role;
+    $("#welcomeTitle").textContent = `Welcome${profile?.display_name ? ", "+profile.display_name : ""}`;
+    $("#roleLabel").textContent = roleNames[role] || "School user";
+    if(role==="admin") await adminView();
+    else if(role==="teacher") await teacherView(user);
+    else if(role==="parent") await parentView(user);
+    else $("#dashboardContent").innerHTML='<div class="notice">Your school role is not configured. Contact the school administrator.</div>';
+  }
+  async function adminView() {
+    const [students, staff, applications, today, teacherList] = await Promise.all([
+      db.from("students").select("id",{count:"exact",head:true}).eq("school_id",window.SCHOOL_ID).eq("active",true),
+      db.from("profiles").select("id",{count:"exact",head:true}).eq("school_id",window.SCHOOL_ID).eq("role","teacher").eq("active",true),
+      db.from("admission_enquiries").select("id",{count:"exact",head:true}).eq("school_id",window.SCHOOL_ID).eq("status","submitted"),
+      db.from("attendance_records").select("id",{count:"exact",head:true}).eq("school_id",window.SCHOOL_ID).eq("attendance_date",new Date().toISOString().slice(0,10)),
+      db.from("profiles").select("id,display_name").eq("school_id",window.SCHOOL_ID).eq("role","teacher").eq("active",true).order("display_name")
+    ]);
+    $("#dashboardContent").innerHTML = `
+      <div class="stats"><div class="stat"><small>Active students</small><strong>${students.count ?? "—"}</strong></div><div class="stat"><small>Active teachers</small><strong>${staff.count ?? "—"}</strong></div><div class="stat"><small>New applications</small><strong>${applications.count ?? "—"}</strong></div><div class="stat"><small>Attendance records today</small><strong>${today.count ?? "—"}</strong></div></div>
+      <div class="panel"><h3>Teaching staff</h3><div id="schoolStaffList">${teacherList.error ? "Staff list is unavailable." : teacherList.data?.length ? teacherList.data.map(t => `<p>${safe(t.display_name || "Teacher account")}</p>`).join("") : "No active teachers have been registered yet."}</div></div>
+      <div class="dashboard-columns"><section class="panel"><h3>Recent admission enquiries</h3><div id="applicationsList">Loading…</div></section><section class="panel"><h3>Publish a school notice</h3><form id="noticeForm"><label>Title<input name="title" required maxlength="160"></label><label>Message<textarea name="body" required maxlength="3000"></textarea></label><label>Audience<select name="audience"><option value="all">All portal users</option><option value="parents">Parents</option><option value="teachers">Teachers</option></select></label><button class="btn primary">Publish notice</button><p id="noticeMessage" class="form-message"></p></form></section></div>
+      <div class="panel"><h3>Attendance summary</h3><p>Review saved attendance records for the selected month. The summary shows recorded present, absent and late entries.</p><label>Month<input id="monthFilter" type="month" value="${new Date().toISOString().slice(0,7)}"></label><button id="loadMonthly" class="btn ghost">Load monthly totals</button><div id="monthlySummary"></div></div>`;
+    const {data:apps}=await db.from("admission_enquiries").select("id,student_name,class_requested,guardian_name,guardian_phone,created_at,status").eq("school_id",window.SCHOOL_ID).order("created_at",{ascending:false}).limit(10);
+    $("#applicationsList").innerHTML = apps?.length ? `<div class="table-wrap"><table><thead><tr><th>Applicant</th><th>Class</th><th>Guardian</th><th>Status</th><th>Action</th></tr></thead><tbody>${apps.map(a=>`<tr><td>${safe(a.student_name)}</td><td>${safe(a.class_requested)}</td><td>${safe(a.guardian_name)}<br>${safe(a.guardian_phone)}</td><td>${safe(a.status)}</td><td><button class="small-btn" data-app="${a.id}">Mark reviewing</button></td></tr>`).join("")}</tbody></table></div>` : "No applications yet.";
+    $("#applicationsList").querySelectorAll("[data-app]").forEach(b=>b.addEventListener("click",async()=>{const {error}=await db.from("admission_enquiries").update({status:"reviewing"}).eq("school_id",window.SCHOOL_ID).eq("id",b.dataset.app); if(error) alert("Could not update status; check policies."); else await adminView();}));
+    $("#noticeForm").addEventListener("submit",async e=>{e.preventDefault();const p=Object.fromEntries(new FormData(e.currentTarget));const {error}=await db.from("announcements").insert({school_id:window.SCHOOL_ID,title:p.title,body:p.body,audience:p.audience,created_by:(await db.auth.getUser()).data.user.id});say("#noticeMessage",error?"Could not publish notice. Check SQL policies.":"Notice published.",!!error);if(!error)e.currentTarget.reset();});
+    $("#loadMonthly").addEventListener("click",async()=>{const month=$("#monthFilter").value;if(!month)return;const start=month+"-01";const end=new Date(Number(month.slice(0,4)),Number(month.slice(5,7)),1).toISOString().slice(0,10);const {data,error}=await db.from("attendance_records").select("status,attendance_date").eq("school_id",window.SCHOOL_ID).gte("attendance_date",start).lt("attendance_date",end);if(error){$("#monthlySummary").textContent="Could not load totals; check permissions.";return;}const counts={present:0,absent:0,late:0};(data||[]).forEach(r=>counts[r.status]=(counts[r.status]||0)+1);$("#monthlySummary").innerHTML=`<p>Records in month: ${(data||[]).length}. Present: ${counts.present||0}; absent: ${counts.absent||0}; late: ${counts.late||0}.</p>`;});
+    try { await renderAcademicTools("admin"); }
+    catch (error) { console.error("Academic tools failed to load:", error); }
+  }
+
+async function renderAcademicTools(role) {
+  const host = document.querySelector("#dashboardContent");
+
+  host.insertAdjacentHTML("beforeend", `
+    <section class="panel" id="academicPanel">
+      <h3>Academic Reports Management</h3>
+      <p>Manage subjects, assessments and pupil marks.</p>
+
+      ${role === "admin" ? `
+        <form id="subjectForm">
+          <label>New subject
+            <input name="name" required maxlength="100">
+          </label>
+          <button class="btn primary">Add subject</button>
+          <p id="subjectMessage" class="form-message"></p>
+        </form>
+      ` : ""}
+
+      <hr>
+
+      <form id="assessmentForm">
+        <label>Class
+          <select name="class_id" id="academicClass" required>
+            <option value="">Loading classes…</option>
+          </select>
+        </label>
+
+        <label>Subject
+          <select name="subject_id" id="academicSubject" required>
+            <option value="">Loading subjects…</option>
+          </select>
+        </label>
+
+        <label>Term
+          <select name="term" required>
+            <option value="Term 1">Term 1</option>
+            <option value="Term 2">Term 2</option>
+            <option value="Term 3">Term 3</option>
+          </select>
+        </label>
+
+        <label>Academic year
+          <input name="academic_year" type="number"
+            min="2020" max="2100" value="${new Date().getFullYear()}" required>
+        </label>
+
+        <label>Assessment name
+          <input name="assessment_name" value="End of term" required>
+        </label>
+
+        <label>Maximum mark
+          <input name="max_score" type="number" min="1"
+            step="0.01" value="100" required>
+        </label>
+
+        <button class="btn primary">Create assessment</button>
+        <p id="assessmentMessage" class="form-message"></p>
+      </form>
+
+      <hr>
+
+      <label>Select assessment
+        <select id="assessmentPick">
+          <option value="">Choose an assessment</option>
+        </select>
+      </label>
+
+      <button id="loadAcademicRoster" class="btn ghost">
+        Load pupils and marks
+      </button>
+
+      <div id="academicRoster"></div>
+    </section>
+  `);
+
+  const currentUser = (await db.auth.getUser()).data.user;
+
+  async function loadChoices() {
+    const [classesResult, subjectsResult] = await Promise.all([
+      db.from("classes").select("id,name").eq("school_id",window.SCHOOL_ID).order("name"),
+      db.from("academic_subjects")
+        .select("id,name").eq("school_id",window.SCHOOL_ID).eq("active", true).order("name")
+    ]);
+
+    if (classesResult.error || subjectsResult.error) {
+      alert("Could not load classes or subjects. Check Supabase RLS.");
+      return;
+    }
+
+    document.querySelector("#academicClass").innerHTML =
+      `<option value="">Choose class</option>` +
+      (classesResult.data || []).map(c =>
+        `<option value="${c.id}">${safe(c.name)}</option>`
+      ).join("");
+
+    document.querySelector("#academicSubject").innerHTML =
+      `<option value="">Choose subject</option>` +
+      (subjectsResult.data || []).map(s =>
+        `<option value="${s.id}">${safe(s.name)}</option>`
+      ).join("");
+  }
+
+  async function loadAssessments() {
+    const { data, error } = await db
+      .from("academic_assessments")
+      .select("id,assessment_name,term,academic_year,max_score,subject:academic_subjects(name),class:classes(name)")
+      .eq("school_id",window.SCHOOL_ID).order("academic_year", { ascending: false });
+
+    const pick = document.querySelector("#assessmentPick");
+
+    if (error) {
+      pick.innerHTML = `<option value="">Could not load assessments</option>`;
+      return;
+    }
+
+    pick.innerHTML = `<option value="">Choose an assessment</option>` +
+      (data || []).map(a => `
+        <option value="${a.id}">
+          ${safe(a.class?.name)} — ${safe(a.subject?.name)} —
+          ${safe(a.term)} ${a.academic_year} —
+          ${safe(a.assessment_name)}
+        </option>
+      `).join("");
+  }
+
+  const subjectForm = document.querySelector("#subjectForm");
+
+  if (subjectForm) {
+    subjectForm.addEventListener("submit", async e => {
+      e.preventDefault();
+
+      const name = new FormData(subjectForm).get("name").trim();
+      const { error } = await db.from("academic_subjects").insert({ school_id:window.SCHOOL_ID, name });
+
+      say("#subjectMessage",
+        error ? "Could not add subject: " + error.message : "Subject added.",
+        !!error
+      );
+
+      if (!error) {
+        subjectForm.reset();
+        await loadChoices();
+      }
+    });
+  }
+
+  document.querySelector("#assessmentForm")
+    .addEventListener("submit", async e => {
+      e.preventDefault();
+
+      const f = Object.fromEntries(new FormData(e.currentTarget));
+      const payload = {
+        school_id: window.SCHOOL_ID,
+        class_id: f.class_id,
+        subject_id: f.subject_id,
+        term: f.term,
+        academic_year: Number(f.academic_year),
+        assessment_name: f.assessment_name.trim(),
+        max_score: Number(f.max_score),
+        created_by: currentUser.id
+      };
+
+      const { error } = await db.from("academic_assessments").insert(payload);
+
+      say("#assessmentMessage",
+        error ? "Could not create assessment: " + error.message :
+          "Assessment created successfully.",
+        !!error
+      );
+
+      if (!error) await loadAssessments();
+    });
+
+  document.querySelector("#loadAcademicRoster")
+    .addEventListener("click", async () => {
+      const assessmentId =
+        document.querySelector("#assessmentPick").value;
+
+      const roster = document.querySelector("#academicRoster");
+
+      if (!assessmentId) {
+        roster.textContent = "Choose an assessment first.";
+        return;
+      }
+
+      const { data: assessment, error: assessmentError } = await db
+        .from("academic_assessments")
+        .select("id,class_id,max_score")
+        .eq("school_id",window.SCHOOL_ID)
+        .eq("id", assessmentId)
+        .single();
+
+      if (assessmentError) {
+        roster.textContent = "Could not load assessment.";
+        return;
+      }
+
+      const [studentsResult, marksResult] = await Promise.all([
+        db.from("students")
+          .select("id,full_name,student_code")
+          .eq("school_id",window.SCHOOL_ID)
+          .eq("class_id", assessment.class_id)
+          .eq("active", true)
+          .order("full_name"),
+        db.from("academic_marks")
+          .select("student_id,score,teacher_comment")
+          .eq("school_id",window.SCHOOL_ID)
+          .eq("assessment_id", assessmentId)
+      ]);
+
+      if (studentsResult.error || marksResult.error) {
+        roster.textContent =
+          "Could not load pupils or marks. Check table access and RLS.";
+        return;
+      }
+
+      const oldMarks = Object.fromEntries(
+        (marksResult.data || []).map(m => [m.student_id, m])
+      );
+
+      roster.innerHTML = studentsResult.data?.length ? `
+        <form id="academicMarksForm">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Pupil</th><th>Mark / ${assessment.max_score}</th></tr>
+              </thead>
+              <tbody>
+                ${studentsResult.data.map(s => {
+                  const mark = oldMarks[s.id];
+                  return `
+                    <tr>
+                      <td>${safe(s.full_name)}</td>
+                      <td>
+                        <input type="number" name="${s.id}"
+                          min="0" max="${assessment.max_score}"
+                          step="0.01" required
+                          value="${mark ? mark.score : ""}">
+                      </td>
+                    </tr>
+                  `;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>
+          <button class="btn primary">Save marks</button>
+          <p id="marksMessage" class="form-message"></p>
+        </form>
+      ` : "No active pupils found in this class.";
+
+      const marksForm = document.querySelector("#academicMarksForm");
+      if (!marksForm) return;
+
+      marksForm.addEventListener("submit", async e => {
+        e.preventDefault();
+
+        const rows = [...new FormData(marksForm).entries()].map(
+          ([student_id, score]) => ({
+            school_id: window.SCHOOL_ID,
+            assessment_id: assessmentId,
+            student_id,
+            score: Number(score),
+            updated_by: currentUser.id
+          })
+        );
+
+        if (rows.some(r =>
+          !Number.isFinite(r.score) ||
+          r.score < 0 ||
+          r.score > Number(assessment.max_score)
+        )) {
+          say("#marksMessage", "One or more marks are outside the allowed range.", true);
+          return;
+        }
+
+        const { error } = await db.from("academic_marks")
+          .upsert(rows, { onConflict: "assessment_id,student_id" });
+
+        say("#marksMessage",
+          error ? "Could not save marks: " + error.message :
+            "Marks saved successfully.",
+          !!error
+        );
+      });
+    });
+
+  await loadChoices();
+  await loadAssessments();
+}
+
+
+  async function teacherView(user) {
+    const {data:classes,error}=await db.from("classes").select("id,name,level").eq("school_id",window.SCHOOL_ID).order("sort_order");
+    if(error){$("#dashboardContent").innerHTML='<div class="notice">Could not load classes. Ask the administrator to check your permissions.</div>';return;}
+    $("#dashboardContent").innerHTML=`<div class="panel"><h3>Create a practice quiz</h3>
+      <form id="teacherQuizForm">
+        <label>Quiz title<input name="title" required maxlength="120"></label>
+        <label>Question<input name="question" required maxlength="500"></label>
+        <label>Option A<input name="optionA" required maxlength="200"></label>
+        <label>Option B<input name="optionB" required maxlength="200"></label>
+        <label>Option C<input name="optionC" required maxlength="200"></label>
+        <label>Correct answer<select name="correct"><option value="0">Option A</option><option value="1">Option B</option><option value="2">Option C</option></select></label>
+        <button class="btn primary" type="submit">Publish quiz</button>
+        <p id="teacherQuizStatus" class="form-message" aria-live="polite"></p>
+      </form>
+    </div><div class="panel"><h3>Take class attendance</h3><label>Class<select id="classPick"><option value="">Choose class</option>${(classes||[]).map(c=>`<option value="${c.id}">${safe(c.name)}</option>`).join("")}</select></label><label>Date<input id="attDate" type="date" value="${new Date().toISOString().slice(0,10)}"></label><button id="loadRoster" class="btn primary">Load class roster</button><div id="roster"></div></div><div class="panel"><h3>Teacher notices</h3><div id="teacherNotices">Loading…</div></div>`;
+    const teacherQuizForm = $("#teacherQuizForm");
+    teacherQuizForm.addEventListener("submit", event => {
+      event.preventDefault();
+      const values = Object.fromEntries(new FormData(teacherQuizForm).entries());
+      const quizStoreKey = "sgjs_demo_quizzes";
+      let saved = [];
+      try { saved = JSON.parse(localStorage.getItem(quizStoreKey) || "[]"); } catch {}
+      saved.unshift({
+        teacher: user.email || "School teacher",
+        title: values.title.trim(),
+        question: values.question.trim(),
+        options: [values.optionA.trim(), values.optionB.trim(), values.optionC.trim()],
+        correct: Number(values.correct)
+      });
+      localStorage.setItem(quizStoreKey, JSON.stringify(saved));
+      window.dispatchEvent(new Event("schoolQuizUpdated"));
+      $("#teacherQuizStatus").textContent = "Quiz added to this browser's public practice preview.";
+      teacherQuizForm.reset();
+    });
+    $("#loadRoster").addEventListener("click",async()=>{const cid=$("#classPick").value,date=$("#attDate").value;if(!cid||!date)return;const {data:students,error}=await db.from("students").select("id,student_code,full_name").eq("school_id",window.SCHOOL_ID).eq("class_id",cid).eq("active",true).order("full_name");if(error){$("#roster").textContent="Unable to load students. Check class assignment and RLS.";return;}const {data:existing}=await db.from("attendance_records").select("student_id,status").eq("school_id",window.SCHOOL_ID).eq("class_id",cid).eq("attendance_date",date);const old=Object.fromEntries((existing||[]).map(r=>[r.student_id,r.status]));$("#roster").innerHTML=students?.length?`<form id="attendanceForm"><div class="table-wrap"><table><thead><tr><th>Student</th><th>Attendance</th></tr></thead><tbody>${students.map(s=>`<tr><td>${safe(s.full_name)}<small class="subline">${safe(s.student_code)}</small></td><td><select name="${s.id}"><option value="present" ${old[s.id]==="present"?"selected":""}>Present</option><option value="absent" ${old[s.id]==="absent"?"selected":""}>Absent</option><option value="late" ${old[s.id]==="late"?"selected":""}>Late</option></select></td></tr>`).join("")}</tbody></table></div><button class="btn primary">Save attendance</button><p id="attendanceMessage" class="form-message"></p></form>`:"No active students found in this class.";
+      const form=$("#attendanceForm");if(form)form.addEventListener("submit",async e=>{e.preventDefault();const rows=[...new FormData(form).entries()].map(([student_id,status])=>({student_id,class_id:cid,school_id:window.SCHOOL_ID,attendance_date:date,status,marked_by:user.id}));const {error}=await db.from("attendance_records").upsert(rows,{onConflict:"student_id,attendance_date"});say("#attendanceMessage",error?"Could not save attendance. Check your class permissions.":"Attendance saved.",!!error);});
+    });
+    await loadNotices("#teacherNotices","teachers");
+    try { await renderAcademicTools("teacher"); }
+    catch (error) { console.error("Academic tools failed to load:", error); }
+  }
+
+  async function parentView(user) {
+    $("#dashboardContent").innerHTML='<div class="dashboard-columns"><section class="panel"><h3>My children</h3><div id="childrenList">Loading…</div></section><section class="panel"><h3>Notifications & school notices</h3><div id="parentNotices">Loading…</div></section></div><section class="panel"><h3>Private talent corner</h3><div id="talentList">Loading…</div><p class="subline">Only approved clips are shown to signed-in school families. Do not share links publicly.</p></section>';
+    const {data:links,error}=await db.from("parent_students").select("student:students(id,full_name,student_code,class:classes(name))").eq("school_id",window.SCHOOL_ID).eq("parent_id",user.id);
+    $("#childrenList").innerHTML=error?"Could not load children. Ask the administrator to link your account.":links?.length?links.map(x=>`<div class="child-card"><b>${safe(x.student?.full_name)}</b><span>${safe(x.student?.class?.name||"Class not assigned")}</span><button class="small-btn" data-child="${x.student?.id}">View reports & attendance</button><div id="child-${x.student?.id}"></div></div>`).join(""):"No children linked to this account yet.";
+    $("#childrenList").querySelectorAll("[data-child]").forEach(b=>b.addEventListener("click",async()=>{const id=b.dataset.child;const target=$("#child-"+id);const [reports,att]=await Promise.all([db.from("report_cards").select("id,term,academic_year,average,grade,teacher_comment,published").eq("school_id",window.SCHOOL_ID).eq("student_id",id).eq("published",true).order("academic_year",{ascending:false}),db.from("attendance_records").select("attendance_date,status").eq("school_id",window.SCHOOL_ID).eq("student_id",id).order("attendance_date",{ascending:false}).limit(30)]);target.innerHTML=`<h4>Published reports</h4>${reports.data?.length?reports.data.map(r=>`<div class="report-row">${safe(r.academic_year)} · ${safe(r.term)} · Average: ${safe(r.average)} · Grade: ${safe(r.grade)} ${r.teacher_comment?`<p>${safe(r.teacher_comment)}</p>`:""}<button class="small-btn" onclick="window.print()">Print page</button></div>`).join(""):"No published reports."}<h4>Recent attendance</h4>${att.data?.length?att.data.map(a=>`<p>${safe(a.attendance_date)} — ${safe(a.status)}</p>`).join(""):"No attendance records."}`;}));
+    await loadNotices("#parentNotices","parents");
+    const {data:t}=await db.from("talent_clips").select("id,title,description,storage_path,created_at").eq("school_id",window.SCHOOL_ID).eq("approved",true).order("created_at",{ascending:false});
+    $("#talentList").innerHTML=t?.length?t.map(v=>`<div class="talent-row"><b>${safe(v.title)}</b><p>${safe(v.description)}</p><button class="small-btn" data-talent="${safe(v.storage_path)}">Open private clip</button></div>`).join(""):"No approved clips have been published.";
+    $("#talentList").querySelectorAll("[data-talent]").forEach(b=>b.addEventListener("click",async()=>{const {data,error}=await db.storage.from("talent-private").createSignedUrl(b.dataset.talent,60);if(error){alert("Could not open clip. Ask the school administrator.");return;}window.open(data.signedUrl,"_blank","noopener");}));
+  }
+  async function loadNotices(target,audience) {const {data,error}=await db.from("announcements").select("title,body,created_at,audience").eq("school_id",window.SCHOOL_ID).in("audience",["all",audience]).order("created_at",{ascending:false}).limit(20);$(target).innerHTML=error?"Could not load notices.":data?.length?data.map(n=>`<article class="notice-item"><b>${safe(n.title)}</b><small>${safe(new Date(n.created_at).toLocaleString())}</small><p>${safe(n.body)}</p></article>`).join(""):"No notices yet.";}
+  if(db) db.auth.getSession().then(({data})=>{if(data.session)renderDashboard(data.session.user);});
+  if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("service-worker.js").catch(()=>{});
+
+  const yearEl = document.querySelector("#currentYear");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  document.querySelectorAll("[data-event-filter]").forEach(button => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll("[data-event-filter]").forEach(b => b.classList.toggle("active", b === button));
+      const filter = button.dataset.eventFilter;
+      document.querySelectorAll("#publicCalendar .event-card").forEach(card => card.classList.toggle("hidden", filter !== "all" && card.dataset.category !== filter));
+    });
+  });
+
+  let selectedResource = "all";
+  const resourceSearch = document.querySelector("#resourceSearch");
+  const applyResourceFilters = () => {
+    const query = (resourceSearch?.value || "").trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll("#resourceGrid .image-card").forEach(card => {
+      const categoryMatches = selectedResource === "all" || card.dataset.resource === selectedResource;
+      const searchMatches = !query || (card.dataset.search + " " + card.textContent).toLowerCase().includes(query);
+      const visible = categoryMatches && searchMatches;
+      card.classList.toggle("hidden", !visible);
+      if (visible) shown++;
+    });
+    document.querySelector("#resourceNoResults")?.classList.toggle("hidden", shown > 0);
+  };
+  document.querySelectorAll("[data-resource-filter]").forEach(button => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll("[data-resource-filter]").forEach(b => b.classList.toggle("active", b === button));
+      selectedResource = button.dataset.resourceFilter;
+      applyResourceFilters();
+    });
+  });
+  resourceSearch?.addEventListener("input", applyResourceFilters);
+
+  document.querySelectorAll(".demo-detail").forEach(button => {
+    button.addEventListener("click", () => {
+      const title = button.dataset.title || "Learning activity";
+      const detail = button.dataset.detail || "This is sample frontend content.";
+      let dialog = document.querySelector("#demoDialog");
+      if (!dialog) {
+        dialog = document.createElement("dialog");
+        dialog.id = "demoDialog";
+        dialog.style.cssText = "max-width:520px;width:calc(100% - 32px);border:1px solid #dce5df;border-radius:18px;padding:25px;box-shadow:0 20px 80px #0003;color:#1c2d26";
+        dialog.innerHTML = '<button type="button" id="closeDemoDialog" class="small-btn" style="float:right">Close ✕</button><p class="eyebrow">SCHOOL INFORMATION</p><h2 id="demoDialogTitle" style="color:#124734"></h2><p id="demoDialogBody"></p><p class="subline"></p>';
+        document.body.appendChild(dialog);
+        dialog.querySelector("#closeDemoDialog").addEventListener("click", () => dialog.close());
+        dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
+      }
+      dialog.querySelector("#demoDialogTitle").textContent = title;
+      dialog.querySelector("#demoDialogBody").textContent = detail;
+      if (typeof dialog.showModal === "function") dialog.showModal();
+      else alert(title + "\\n\\n" + detail);
+    });
+  });
+  document.querySelectorAll("#nav a").forEach(link => link.addEventListener("click", () => document.querySelector("#nav")?.classList.remove("open")));
+
+function calculateAverage(scores) {
+  if (!scores.length) return null;
+
+  const total = scores.reduce((sum, score) => sum + score, 0);
+  return total / scores.length;
+}
+
+function gradeFromPercentage(percent) {
+  // Demonstration grading scale; configure the official school scale before live reporting.
+  if (percent >= 80) return "A";
+  if (percent >= 70) return "B";
+  if (percent >= 60) return "C";
+  if (percent >= 50) return "D";
+  return "E";
+}
+
+function rankPupils(pupils) {
+  const sorted = [...pupils].sort(
+    (a, b) => b.average - a.average
+  );
+
+  let previousAverage = null;
+  let position = 0;
+
+  return sorted.map((pupil, index) => {
+    if (pupil.average !== previousAverage) {
+      position = index + 1;
+      previousAverage = pupil.average;
+    }
+
+    return { ...pupil, position };
+  });
+}
+})();
+
+</script>
+
+
+<script id="deluxe-upgrade-functionality">
+(() => {
+  const footer = document.querySelector('body>footer');
+  if (footer && !footer.querySelector('.footer-bottom')) {
+    footer.insertAdjacentHTML('beforeend', `
+      <div class="footer-bottom">
+        <span>© <span id="footerYear"></span> Vision Nursery and Primary School · Learn. Grow. Shine.</span>
+        <span><a href="#home">Back to top ↑</a> · <a href="#admissions">Admissions</a> · <a href="#calendar">School calendar</a> · <a href="#portal">Secure portal</a></span>
+      </div>`);
+  }
+  const year = document.querySelector('#footerYear');
+  if (year) year.textContent = new Date().getFullYear();
+
+  const search = document.querySelector('#labSearch');
+  const cards = [...document.querySelectorAll('#labGrid .lab-card')];
+  const filters = [...document.querySelectorAll('.lab-filter')];
+  const empty = document.querySelector('#labEmpty');
+  let category = 'all';
+  function filterLab() {
+    const query = (search?.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card => {
+      const matchesCategory = category === 'all' || card.dataset.category === category;
+      const matchesQuery = !query || (card.dataset.search + ' ' + card.innerText).toLowerCase().includes(query);
+      const show = matchesCategory && matchesQuery;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+    if (empty) empty.hidden = visible > 0;
+  }
+  search?.addEventListener('input', filterLab);
+  filters.forEach(button => button.addEventListener('click', () => {
+    category = button.dataset.labFilter || 'all';
+    filters.forEach(item => item.classList.toggle('active', item === button));
+    filterLab();
+  }));
+
+  // Give the authenticated dashboard a distinct palette based on the role label returned by the existing app.
+  const dashboard = document.querySelector('#dashboard');
+  const roleLabel = document.querySelector('#roleLabel');
+  function colorPortal() {
+    if (!dashboard || !roleLabel) return;
+    const role = roleLabel.textContent.toLowerCase();
+    dashboard.classList.remove('role-admin','role-teacher','role-parent','role-student');
+    if (role.includes('admin')) dashboard.classList.add('role-admin');
+    else if (role.includes('teacher')) dashboard.classList.add('role-teacher');
+    else if (role.includes('parent')) dashboard.classList.add('role-parent');
+    else if (role.includes('student') || role.includes('pupil')) dashboard.classList.add('role-student');
+  }
+  if (roleLabel && window.MutationObserver) {
+    new MutationObserver(colorPortal).observe(roleLabel, {childList:true,subtree:true,characterData:true});
+    colorPortal();
+  }
+})();
+</script>
+
+
+
+<script id="school-multilingual-learning-features">
+(() => {
+  const translations = {
+    lg: {
+      "Home":"Awaka","About":"Ebifa ku Ssomero","Admissions":"Okwewandiisa","Learning & reports":"Okuyiga n' Lipoota","Talent corner":"Ebitone by'Abayizi","School calendar":"Kalenda y'Essomero","Contact":"Tukwasaganye",
+      "Growing confidence at every step":"Okukula mu kwesiga buli mutendera","Apply for admission":"Saba okwewandiisa","Sign in to portal":"Yingira mu akawunti","Portal sign in":"Okuyingira mu Portal",
+      "Practice, print and learn at home":"Yiga, fulumya era osome awaka","Mathematics practice":"Ekyokulabirako eky'okufulumya: Okubala","Reading document with voice":"Ekyokulabirako eky'okusoma n'eddoboozi","Listen to document":"Wuliriza ekiwandiiko","Stop voice":"Komya eddoboozi",
+      "Quizzes and classroom questions":"Ebibuuzo n'okugezesa mu kibiina","Teacher quiz creator":"Omukozi w'ebibuuzo · Ekyokulabirako","Publish quiz":"fulumya ekigezo ekyokulabirako","Post comment":"Wandiika endowooza",
+      "Early learning warning system":"Enteekateeka y'okulabula ku kuyiga nga bukyali","Learning progress alert (illustrative example)":"Okulabula okw'ekyokulabirako ku nkulaakulana y'okuyiga"
+    },
+    sw: {
+      "Home":"Nyumbani","About":"Kuhusu shule","Admissions":"Uandikishaji","Learning & reports":"Masomo na ripoti","Talent corner":"Vipaji vya wanafunzi","School calendar":"Kalenda ya shule","Contact":"Wasiliana nasi",
+      "Growing confidence at every step":"Kujenga kujiamini katika kila hatua","Apply for admission":"Omba nafasi ya kujiunga","Sign in to portal":"Ingia kwenye tovuti","Portal sign in":"Kuingia kwenye tovuti",
+      "Practice, print and learn at home":"Jifunze, chapisha na soma nyumbani","Mathematics practice":"Mfano wa zoezi la hesabu la kuchapisha","Reading document with voice":"Somo la mfano lenye sauti","Listen to document":"Sikiliza somo","Stop voice":"Simamisha sauti",
+      "Quizzes and classroom questions":"Majaribio na maswali ya darasani","Teacher quiz creator":"Sehemu ya mwalimu kuunda jaribio · Mfano","Publish quiz":"Chapisha jaribio la mfano","Post comment":"Tuma maoni",
+      "Early learning warning system":"Mfumo wa tahadhari ya mapema ya masomo","Learning progress alert (illustrative example)":"Mfano wa tahadhari ya maendeleo ya masomo"
+    }
+  };
+  const languageSelect = document.getElementById('siteLanguage');
+  const originalText = new WeakMap();
+  const translatable = [...document.querySelectorAll('h1,h2,h3,p,a,button,.eyebrow')];
+  translatable.forEach(el => originalText.set(el, el.textContent.trim()));
+  function setLanguage(lang) {
+    const dict = translations[lang] || {};
+    translatable.forEach(el => {
+      const original = originalText.get(el);
+      if (dict[original]) el.textContent = dict[original];
+    });
+    document.documentElement.lang = lang === 'lg' ? 'lg' : lang === 'sw' ? 'sw' : 'en';
+  }
+  languageSelect?.addEventListener('change', e => setLanguage(e.target.value));
+
+  // Printable learning material: open a clean print view for the selected worksheet.
+  document.querySelectorAll('.print-material').forEach(button => button.addEventListener('click', () => {
+    const sheet = document.getElementById(button.dataset.print);
+    if (!sheet) return;
+    const popup = window.open('', '_blank');
+    if (!popup) { alert('Please allow pop-ups to print this worksheet.'); return; }
+    popup.document.write(`<!doctype html><html><head><title>Printable school material</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.7 Arial,sans-serif;color:#111;padding:28px;max-width:800px;margin:auto}h2,h3{text-align:center}li{margin:18px 0}small{display:block;margin-top:30px;color:#555}@media print{body{padding:0}}</style></head><body>${sheet.innerHTML}</body></html>`);
+    popup.document.close(); popup.focus(); popup.print();
+  }));
+
+  // Read the sample passage aloud using the voice installed on the visitor's browser/device.
+  const readBtn = document.getElementById('readDocument');
+  const stopBtn = document.getElementById('stopReading');
+  const voiceStatus = document.getElementById('voiceStatus');
+  function stopVoice() {
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    if (voiceStatus) voiceStatus.textContent = 'Reading stopped.';
+  }
+  readBtn?.addEventListener('click', () => {
+    if (!('speechSynthesis' in window)) {
+      voiceStatus.textContent = 'Voice reading is not supported by this browser. Try an updated Chrome browser.';
+      return;
+    }
+    stopVoice();
+    const passage = document.querySelector('#voiceDocument')?.innerText || '';
+    const utterance = new SpeechSynthesisUtterance(passage);
+    utterance.lang = languageSelect?.value === 'sw' ? 'sw-KE' : languageSelect?.value === 'lg' ? 'lg' : 'en-GB';
+    utterance.rate = 0.9;
+    utterance.onstart = () => voiceStatus.textContent = 'Reading aloud…';
+    utterance.onend = () => voiceStatus.textContent = 'Finished reading.';
+    utterance.onerror = () => voiceStatus.textContent = 'This device may not have a suitable voice installed for the selected language.';
+    window.speechSynthesis.speak(utterance);
+  });
+  stopBtn?.addEventListener('click', stopVoice);
+  window.addEventListener('beforeunload', stopVoice);
+
+  // Public quiz preview data. Teacher-created preview quizzes are stored in this browser.
+  const quizForm = document.getElementById('quizCreateForm');
+  const quizList = document.getElementById('quizList');
+  const commentForm = document.getElementById('quizCommentForm');
+  const commentList = document.getElementById('quizComments');
+  const storage = {
+    get(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; } },
+    set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
+  };
+  let quizzes = storage.get('sgjs_demo_quizzes', []);
+  let comments = storage.get('sgjs_demo_comments', []);
+  let reactions = storage.get('sgjs_demo_reactions', {});
+  function renderQuizzes() {
+    quizList.replaceChildren();
+    if (!quizzes.length) { quizList.innerHTML = '<p class="small-note">New practice questions will appear here when teachers publish them.</p>'; return; }
+    quizzes.forEach((q, index) => {
+      const card = document.createElement('article'); card.className = 'quiz-item';
+      const heading = document.createElement('h4'); heading.textContent = q.title + ' · ' + q.teacher;
+      const question = document.createElement('p'); question.textContent = q.question;
+      card.append(heading, question);
+      q.options.forEach((option, i) => {
+        const label = document.createElement('label'); label.className = 'quiz-option';
+        const radio = document.createElement('input'); radio.type = 'radio'; radio.name = 'quiz-' + index; radio.value = i;
+        label.append(radio, document.createTextNode(' ' + option)); card.append(label);
+      });
+      const check = document.createElement('button'); check.type = 'button'; check.className = 'btn ghost'; check.textContent = 'Check answer';
+      const result = document.createElement('p'); result.setAttribute('aria-live','polite');
+      check.addEventListener('click', () => {
+        const selected = card.querySelector('input:checked');
+        result.textContent = !selected ? 'Choose an answer first.' : Number(selected.value) === q.correct ? 'Correct! Well done. 🎉' : 'Not quite. Try again.';
+      });
+      card.append(check, result); quizList.append(card);
+    });
+  }
+  window.addEventListener('schoolQuizUpdated', () => {
+    quizzes = storage.get('sgjs_demo_quizzes', []);
+    renderQuizzes();
+  });
+  function renderComments() {
+    commentList.replaceChildren();
+    comments.forEach(item => {
+      const p = document.createElement('p'); p.className = 'comment-entry';
+      const strong = document.createElement('strong'); strong.textContent = item.name + ': ';
+      p.append(strong,document.createTextNode(item.text)); commentList.append(p);
+    });
+  }
+  commentForm?.addEventListener('submit', e => {
+    e.preventDefault(); comments.unshift({name:document.getElementById('commentName').value.trim(),text:document.getElementById('commentText').value.trim()});
+    storage.set('sgjs_demo_comments',comments); renderComments(); commentForm.reset();
+  });
+  document.querySelectorAll('.reaction').forEach(btn => {
+    const emoji = btn.dataset.reaction;
+    btn.querySelector('span').textContent = reactions[emoji] || 0;
+    btn.addEventListener('click', () => { reactions[emoji] = (reactions[emoji] || 0) + 1; storage.set('sgjs_demo_reactions',reactions); btn.querySelector('span').textContent = reactions[emoji]; });
+  });
+  renderQuizzes(); renderComments();
+})();
+</script>
+<style id="new-learning-features-style">
+.language-picker{display:inline-flex;align-items:center;gap:7px;font-size:.82rem;font-weight:700;color:#315c48;white-space:nowrap}
+.language-picker select{border:1px solid #cbd8cf;border-radius:9px;padding:8px;background:#fff;color:#173f2e;font:inherit}
+.material-card h3,.quiz-community h3{color:#124734}
+.material-icon{font-size:2rem}
+.printable-sheet,.reading-document{background:#fffdf7;border:1px dashed #b8c9bb;border-radius:12px;padding:20px;margin:16px 0;color:#24382e}
+.printable-sheet h2{font-size:1.15rem;text-align:center}.printable-sheet li{margin:13px 0}
+.voice-controls,.reaction-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.small-note{font-size:.88rem;color:#68776f}
+.quiz-community{max-width:900px;margin:24px auto 0}
+.quiz-community label{display:block;font-weight:700;margin:12px 0}
+.quiz-community input,.quiz-community textarea{display:block;width:100%;padding:11px;border:1px solid #cbd8cf;border-radius:9px;font:inherit}
+.reaction{border:1px solid #dce5df;background:#fff;border-radius:999px;padding:9px 14px;cursor:pointer;font-size:1.05rem}
+.quiz-item{border:1px solid #dce5df;border-radius:14px;padding:16px;margin:12px 0;background:#fbfdfb}
+.quiz-option{display:block;padding:8px;border-radius:8px;background:#f2f7f2;margin:6px 0;cursor:pointer}
+.comment-entry{padding:12px;border-bottom:1px solid #e3ece5}
+.warning-demo{max-width:800px;margin:auto;background:linear-gradient(135deg,#fff8e8,#fff);border-color:#f0d49a}
+.warning-header{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.warning-header h3{margin:0;color:#7c4b13}.warning-header p{margin:2px 0;color:#795d3b}
+.warning-symbol{font-size:2rem}.warning-label{margin-left:auto;background:#ffe2a3;color:#794500;padding:6px 12px;border-radius:99px;font-weight:900;font-size:.75rem}
+.warning-subject{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}.warning-subject small{display:block;color:#746b5d}.warning-subject strong{color:#a34d18}.warning-subject .good-status{color:#20764b}
+.progress-track{height:10px;background:#f2dfc8;border-radius:99px;overflow:hidden;margin-top:9px}.progress-track span{display:block;height:100%;background:#df8b35;border-radius:99px}.green-track{background:#d9eadf}.green-track span{background:#2b9560}
+.whatsapp-float{position:fixed;right:18px;bottom:20px;z-index:1000;display:flex;align-items:center;gap:8px;padding:12px 17px;border-radius:999px;background:#1dbf64;color:#fff!important;text-decoration:none;font-weight:850;box-shadow:0 8px 25px #0003}
+.whatsapp-float span{font-size:1.35rem}
+@media(max-width:760px){.language-picker{margin-left:auto}.whatsapp-float{right:13px;bottom:15px;padding:13px;border-radius:50%;width:54px;height:54px;justify-content:center}.whatsapp-float b{display:none}.deluxe-grid.two{grid-template-columns:minmax(0,1fr)}}
+@media print{body>*{display:none!important}#mathWorksheet{display:block!important}}
+</style>
+</body></html>
